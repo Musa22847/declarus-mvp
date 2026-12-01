@@ -1,0 +1,695 @@
+{
+  "document_id": "shared_cartons_10",
+  "image": "shared_cartons_10.png",
+  "expected_output": {
+    "sender": "Juniper Foundry Components",
+    "consignee": "Demo Import Services 110",
+    "items": [
+      {
+        "item_article": "SC10-01",
+        "item_description": "Шайба упорная",
+        "item_quantity": {
+          "value": 159,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 23.45,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 25.46,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 15,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC10-02",
+        "item_description": "Кабельный ввод",
+        "item_quantity": {
+          "value": 54,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 48.6,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 53.33,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 11,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC10-03",
+        "item_description": "Кронштейн крепёжный",
+        "item_quantity": {
+          "value": 286,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 37.2,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 40.47,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 11,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC10-04",
+        "item_description": "Вставка муфты",
+        "item_quantity": {
+          "value": 418,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 75.84,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 79.52,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 4,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC10-05",
+        "item_description": "Кольцо проставочное",
+        "item_quantity": {
+          "value": 413,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 73.02,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 75.68,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 11,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC10-06",
+        "item_description": "Клеммная колодка",
+        "item_quantity": {
+          "value": 320,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 39.21,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 46.1,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 6,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC10-07",
+        "item_description": "Крышка датчика",
+        "item_quantity": {
+          "value": 56,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 50.7,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 59.77,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC10-08",
+        "item_description": "Выключатель концевой",
+        "item_quantity": {
+          "value": 308,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 42.45,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 47.52,
+          "unit": "kg"
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 2014.0,
+        "unit": "pcs"
+      },
+      "item_boxes_count_total": {
+        "value": 66.0,
+        "unit": "box"
+      },
+      "total_net_weight": {
+        "value": 390.47,
+        "unit": "kg"
+      },
+      "total_gross_weight": {
+        "value": 427.85,
+        "unit": "kg"
+      }
+    }
+  },
+  "evidence": {
+    "items": [
+      {
+        "item_boxes_count": {
+          "text": "15",
+          "bbox_percent": {
+            "x": 9.72125244140625,
+            "y": 35.00468603561387,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC10-01",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 35.00468603561387,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Шайба упорная",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 35.00468603561387,
+            "width": 11.76776123046875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "159",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 35.00468603561387,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "25,46",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 35.00468603561387,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "23,45",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 35.00468603561387,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_boxes_count": {
+          "text": "11",
+          "bbox_percent": {
+            "x": 9.72125244140625,
+            "y": 38.753514526710404,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC10-02",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 38.753514526710404,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Кабельный ввод",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 38.753514526710404,
+            "width": 12.482666015625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "54",
+          "bbox_percent": {
+            "x": 63.97125244140624,
+            "y": 38.753514526710404,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "53,33",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 38.753514526710404,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "48,60",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 38.753514526710404,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_boxes_count": {
+          "text": "11",
+          "bbox_percent": {
+            "x": 9.72125244140625,
+            "y": 42.502343017806936,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC10-03",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 42.502343017806936,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Кронштейн крепёжный",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 42.502343017806936,
+            "width": 17.22198486328125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "286",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 42.502343017806936,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "40,47",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 42.502343017806936,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "37,20",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 42.502343017806936,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_boxes_count": {
+          "text": "4",
+          "bbox_percent": {
+            "x": 10.173126220703125,
+            "y": 46.25117150890347,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC10-04",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 46.25117150890347,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Вставка муфты",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 46.25117150890347,
+            "width": 11.6527099609375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "418",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 46.25117150890347,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "79,52",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 46.25117150890347,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "75,84",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 46.25117150890347,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_boxes_count": {
+          "text": "11",
+          "bbox_percent": {
+            "x": 9.72125244140625,
+            "y": 50.0,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC10-05",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 50.0,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Кольцо проставочное",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 50.0,
+            "width": 16.3975830078125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "413",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 50.0,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "75,68",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 50.0,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "73,02",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 50.0,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_boxes_count": {
+          "text": "6",
+          "bbox_percent": {
+            "x": 10.173126220703125,
+            "y": 53.74882849109653,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC10-06",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 53.74882849109653,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Клеммная колодка",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 53.74882849109653,
+            "width": 14.194946289062498,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "320",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 53.74882849109653,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "46,10",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 53.74882849109653,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "39,21",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 53.74882849109653,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC10-07",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 57.49765698219307,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Крышка датчика",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 57.49765698219307,
+            "width": 12.35333251953125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "56",
+          "bbox_percent": {
+            "x": 63.97125244140624,
+            "y": 57.49765698219307,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "59,77",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 57.49765698219307,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "50,70",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 57.49765698219307,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC10-08",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 61.2464854732896,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Выключатель концевой",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 61.2464854732896,
+            "width": 17.795654296875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "308",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 61.2464854732896,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "47,52",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 61.2464854732896,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "42,45",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 61.2464854732896,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      }
+    ],
+    "totals": {
+      "item_boxes_count_total": {
+        "text": "66.0",
+        "bbox_percent": {
+          "x": 9.04364013671875,
+          "y": 64.66729147141518,
+          "width": 3.1627197265624996,
+          "height": 1.143410994611059
+        }
+      },
+      "total_quantity": {
+        "text": "2014.0",
+        "bbox_percent": {
+          "x": 62.38989257812499,
+          "y": 64.66729147141518,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_gross_weight": {
+        "text": "427,85",
+        "bbox_percent": {
+          "x": 74.764892578125,
+          "y": 64.66729147141518,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_net_weight": {
+        "text": "390,47",
+        "bbox_percent": {
+          "x": 87.139892578125,
+          "y": 64.66729147141518,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      }
+    },
+    "sender": {
+      "text": "Juniper Foundry Components",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 17.713214620431113,
+        "width": 26.34765625,
+        "height": 1.4072750702905341
+      }
+    },
+    "consignee": {
+      "text": "Demo Import Services 110",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 23.430178069353328,
+        "width": 23.67578125,
+        "height": 1.4072750702905341
+      }
+    }
+  },
+  "document_fields": {
+    "invoice_number": "DEMO-PL-4610",
+    "document_date": "2026-11-13"
+  },
+  "group_annotations": [
+    {
+      "rows_1based": [
+        7,
+        8
+      ],
+      "item_boxes_count": {
+        "value": 8,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "8",
+        "bbox_percent": {
+          "x": 10.13836669921875,
+          "y": 59.41893158388004,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    }
+  ]
+}

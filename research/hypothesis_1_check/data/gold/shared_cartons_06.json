@@ -1,0 +1,664 @@
+{
+  "document_id": "shared_cartons_06",
+  "image": "shared_cartons_06.png",
+  "expected_output": {
+    "sender": "Fjord Grid Components",
+    "consignee": "Demo Import Services 106",
+    "items": [
+      {
+        "item_article": "SC06-01",
+        "item_description": "Вставка муфты",
+        "item_quantity": {
+          "value": 405,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 69.69,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 79.08,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 13,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC06-02",
+        "item_description": "Шайба упорная",
+        "item_quantity": {
+          "value": 115,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 19.2,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 25.99,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC06-03",
+        "item_description": "Пластина прижимная",
+        "item_quantity": {
+          "value": 95,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 56.12,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 59.94,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC06-04",
+        "item_description": "Втулка клапана",
+        "item_quantity": {
+          "value": 138,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 57.62,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 59.17,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC06-05",
+        "item_description": "Кольцо проставочное",
+        "item_quantity": {
+          "value": 151,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 70.68,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 72.34,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 10,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC06-06",
+        "item_description": "Крышка датчика",
+        "item_quantity": {
+          "value": 398,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 57.38,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 62.12,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC06-07",
+        "item_description": "Корпус подшипника",
+        "item_quantity": {
+          "value": 332,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 13.1,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 15.64,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC06-08",
+        "item_description": "Кабельный ввод",
+        "item_quantity": {
+          "value": 164,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 7.96,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 15.09,
+          "unit": "kg"
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 1798.0,
+        "unit": "pcs"
+      },
+      "item_boxes_count_total": {
+        "value": 36.0,
+        "unit": "box"
+      },
+      "total_net_weight": {
+        "value": 351.75,
+        "unit": "kg"
+      },
+      "total_gross_weight": {
+        "value": 389.37,
+        "unit": "kg"
+      }
+    }
+  },
+  "evidence": {
+    "items": [
+      {
+        "item_boxes_count": {
+          "text": "13",
+          "bbox_percent": {
+            "x": 9.72125244140625,
+            "y": 35.00468603561387,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC06-01",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 35.00468603561387,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Вставка муфты",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 35.00468603561387,
+            "width": 11.6527099609375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "405",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 35.00468603561387,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "79,08",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 35.00468603561387,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "69,69",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 35.00468603561387,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC06-02",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 38.753514526710404,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Шайба упорная",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 38.753514526710404,
+            "width": 11.76776123046875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "115",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 38.753514526710404,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "25,99",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 38.753514526710404,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "19,20",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 38.753514526710404,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC06-03",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 42.502343017806936,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Пластина прижимная",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 42.502343017806936,
+            "width": 16.221435546875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "95",
+          "bbox_percent": {
+            "x": 63.97125244140624,
+            "y": 42.502343017806936,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "59,94",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 42.502343017806936,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "56,12",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 42.502343017806936,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC06-04",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 46.25117150890347,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Втулка клапана",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 46.25117150890347,
+            "width": 11.80267333984375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "138",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 46.25117150890347,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "59,17",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 46.25117150890347,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "57,62",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 46.25117150890347,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_boxes_count": {
+          "text": "10",
+          "bbox_percent": {
+            "x": 9.72125244140625,
+            "y": 50.0,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC06-05",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 50.0,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Кольцо проставочное",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 50.0,
+            "width": 16.3975830078125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "151",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 50.0,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "72,34",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 50.0,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "70,68",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 50.0,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC06-06",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 53.74882849109653,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Крышка датчика",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 53.74882849109653,
+            "width": 12.35333251953125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "398",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 53.74882849109653,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "62,12",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 53.74882849109653,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "57,38",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 53.74882849109653,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC06-07",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 57.49765698219307,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Корпус подшипника",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 57.49765698219307,
+            "width": 14.9534912109375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "332",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 57.49765698219307,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "15,64",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 57.49765698219307,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "13,10",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 57.49765698219307,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC06-08",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 61.2464854732896,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Кабельный ввод",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 61.2464854732896,
+            "width": 12.482666015625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "164",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 61.2464854732896,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "15,09",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 61.2464854732896,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "7,96",
+          "bbox_percent": {
+            "x": 88.04364013671875,
+            "y": 61.2464854732896,
+            "width": 3.1627197265624996,
+            "height": 1.143410994611059
+          }
+        }
+      }
+    ],
+    "totals": {
+      "item_boxes_count_total": {
+        "text": "36.0",
+        "bbox_percent": {
+          "x": 9.04364013671875,
+          "y": 64.66729147141518,
+          "width": 3.1627197265624996,
+          "height": 1.143410994611059
+        }
+      },
+      "total_quantity": {
+        "text": "1798.0",
+        "bbox_percent": {
+          "x": 62.38989257812499,
+          "y": 64.66729147141518,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_gross_weight": {
+        "text": "389,37",
+        "bbox_percent": {
+          "x": 74.764892578125,
+          "y": 64.66729147141518,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_net_weight": {
+        "text": "351,75",
+        "bbox_percent": {
+          "x": 87.139892578125,
+          "y": 64.66729147141518,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      }
+    },
+    "sender": {
+      "text": "Fjord Grid Components",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 17.713214620431113,
+        "width": 20.7861328125,
+        "height": 1.4072750702905341
+      }
+    },
+    "consignee": {
+      "text": "Demo Import Services 106",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 23.430178069353328,
+        "width": 23.67578125,
+        "height": 1.4072750702905341
+      }
+    }
+  },
+  "document_fields": {
+    "invoice_number": "DEMO-PL-4606",
+    "document_date": "2026-11-09"
+  },
+  "group_annotations": [
+    {
+      "rows_1based": [
+        2,
+        3,
+        4
+      ],
+      "item_boxes_count": {
+        "value": 8,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "8",
+        "bbox_percent": {
+          "x": 10.13836669921875,
+          "y": 42.549203373945645,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    },
+    {
+      "rows_1based": [
+        6,
+        7,
+        8
+      ],
+      "item_boxes_count": {
+        "value": 5,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "5",
+        "bbox_percent": {
+          "x": 10.13836669921875,
+          "y": 57.54451733833177,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    }
+  ]
+}

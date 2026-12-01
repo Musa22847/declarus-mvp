@@ -1,0 +1,519 @@
+{
+  "document_id": "shared_cartons_12",
+  "image": "shared_cartons_12.png",
+  "expected_output": {
+    "sender": "Lagoon Controls Components",
+    "consignee": "Demo Import Services 112",
+    "items": [
+      {
+        "item_article": "SC12-01",
+        "item_description": "Sensor cover",
+        "item_quantity": {
+          "value": 171,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 6.97,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 11.69,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 10,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC12-02",
+        "item_description": "Mounting bracket",
+        "item_quantity": {
+          "value": 325,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 47.93,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 52.42,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC12-03",
+        "item_description": "Terminal block",
+        "item_quantity": {
+          "value": 158,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 81.66,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 90.66,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC12-04",
+        "item_description": "Guide roller",
+        "item_quantity": {
+          "value": 123,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 18.58,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 27.61,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC12-05",
+        "item_description": "Spacer ring",
+        "item_quantity": {
+          "value": 86,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 52.93,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 61.76,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC12-06",
+        "item_description": "Cable gland",
+        "item_quantity": {
+          "value": 205,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 79.21,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 83.8,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 7,
+          "unit": "box"
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 1068.0,
+        "unit": "pcs"
+      },
+      "item_boxes_count_total": {
+        "value": 19.0,
+        "unit": "box"
+      },
+      "total_net_weight": {
+        "value": 287.28,
+        "unit": "kg"
+      },
+      "total_gross_weight": {
+        "value": 327.94,
+        "unit": "kg"
+      }
+    }
+  },
+  "evidence": {
+    "items": [
+      {
+        "item_article": {
+          "text": "SC12-01",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 22.492970946579195,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Sensor cover",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 22.492970946579195,
+            "width": 9.5738525390625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "6.97",
+          "bbox_percent": {
+            "x": 50.16864013671874,
+            "y": 22.492970946579195,
+            "width": 3.1627197265624996,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "11.69",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 22.492970946579195,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "10",
+          "bbox_percent": {
+            "x": 76.15875244140625,
+            "y": 22.492970946579195,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "171",
+          "bbox_percent": {
+            "x": 88.33187866210938,
+            "y": 22.492970946579195,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC12-02",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 27.085285848172447,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Mounting bracket",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 27.085285848172447,
+            "width": 12.4652099609375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "47.93",
+          "bbox_percent": {
+            "x": 49.716766357421875,
+            "y": 27.085285848172447,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "52.42",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 27.085285848172447,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "325",
+          "bbox_percent": {
+            "x": 88.33187866210938,
+            "y": 27.085285848172447,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC12-03",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 31.6776007497657,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Terminal block",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 31.6776007497657,
+            "width": 10.565673828125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "81.66",
+          "bbox_percent": {
+            "x": 49.716766357421875,
+            "y": 31.6776007497657,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "90.66",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 31.6776007497657,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "158",
+          "bbox_percent": {
+            "x": 88.33187866210938,
+            "y": 31.6776007497657,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC12-04",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 36.26991565135895,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Guide roller",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 36.26991565135895,
+            "width": 8.3995361328125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "18.58",
+          "bbox_percent": {
+            "x": 49.716766357421875,
+            "y": 36.26991565135895,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "27.61",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 36.26991565135895,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "123",
+          "bbox_percent": {
+            "x": 88.33187866210938,
+            "y": 36.26991565135895,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC12-05",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 40.8622305529522,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Spacer ring",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 40.8622305529522,
+            "width": 8.30987548828125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "52.93",
+          "bbox_percent": {
+            "x": 49.716766357421875,
+            "y": 40.8622305529522,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "61.76",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 40.8622305529522,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "86",
+          "bbox_percent": {
+            "x": 88.78375244140625,
+            "y": 40.8622305529522,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC12-06",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 45.45454545454545,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Cable gland",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 45.45454545454545,
+            "width": 8.67327880859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "79.21",
+          "bbox_percent": {
+            "x": 49.716766357421875,
+            "y": 45.45454545454545,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "83.80",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 45.45454545454545,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "7",
+          "bbox_percent": {
+            "x": 76.61062622070312,
+            "y": 45.45454545454545,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "205",
+          "bbox_percent": {
+            "x": 88.33187866210938,
+            "y": 45.45454545454545,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        }
+      }
+    ],
+    "totals": {
+      "total_net_weight": {
+        "text": "287.28",
+        "bbox_percent": {
+          "x": 49.264892578125,
+          "y": 49.2970946579194,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_gross_weight": {
+        "text": "327.94",
+        "bbox_percent": {
+          "x": 61.764892578125,
+          "y": 49.2970946579194,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "item_boxes_count_total": {
+        "text": "19.0",
+        "bbox_percent": {
+          "x": 75.48114013671875,
+          "y": 49.2970946579194,
+          "width": 3.1627197265624996,
+          "height": 1.143410994611059
+        }
+      },
+      "total_quantity": {
+        "text": "1068.0",
+        "bbox_percent": {
+          "x": 87.202392578125,
+          "y": 49.2970946579194,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      }
+    },
+    "sender": {
+      "text": "Lagoon Controls Components",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 11.715089034676664,
+        "width": 24.9114990234375,
+        "height": 1.3193203783973757
+      }
+    },
+    "consignee": {
+      "text": "Demo Import Services 112",
+      "bbox_percent": {
+        "x": 52.625,
+        "y": 11.715089034676664,
+        "width": 22.196044921875,
+        "height": 1.3193203783973757
+      }
+    }
+  },
+  "document_fields": {
+    "invoice_number": "DEMO-PL-4612",
+    "document_date": "2026-11-15"
+  },
+  "group_annotations": [
+    {
+      "rows_1based": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "item_boxes_count": {
+        "value": 2,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "2",
+        "bbox_percent": {
+          "x": 76.57586669921875,
+          "y": 34.02061855670103,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    }
+  ]
+}

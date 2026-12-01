@@ -1,0 +1,1380 @@
+{
+  "image_sha256": "cf4a32fd6dbf759b1b8b5be0c263a08a3961c94ee348974afdceb511e1edbec1",
+  "ocr": {
+    "page": 1,
+    "page_size_px": {
+      "width": 1600,
+      "height": 2134
+    },
+    "full_text": "УПАКОВОЧНЫЙ ЛИСТ\nDEMO-PL-4610 • 2026-11-13\nГрузоотправитель\nJuniper Foundry Components\nГрузополучатель\nDemo Import Services 110\nЯщики (шт.)\nАртикул\nНаименование\nКол-во (шт.)\nБрутто (кг)\nНетто (кг)\n15\nSC10-01\nШайба упорная\n159\n25,46\n23,45\n11\nSC10-02\nКабельный ввод\n54\n53,33\n48,60\n11\nSC10-03\nКронштейн крепёжный\n286\n40,47\n37,20\n4\nSC10-04\nВставка муфты\n418\n79,52\n75,84\n11\nSC10-05\nКольцо проставочное\n413\n75,68\n73,02\n6\nSC10-06\nКлеммная колодка\n320\n46,10\n39,21\nSC10-07\nКрышка датчика\n56\n59,77\n50,70\nSC10-08\nВыключатель концевой\n308\n47,52\n42,45\n66.0\nИтого\n2014.0\n427,85\n390,47\nУчебный образец\nSYNTHETIC / NOT FOR SHIPPING\n",
+    "lines": [
+      {
+        "text": "УПАКОВОЧНЫЙ ЛИСТ",
+        "bbox_percent": {
+          "x": 30.1875,
+          "y": 6.3261,
+          "width": 39.9375,
+          "height": 1.4527
+        }
+      },
+      {
+        "text": "DEMO-PL-4610 • 2026-11-13",
+        "bbox_percent": {
+          "x": 38.125,
+          "y": 10.4967,
+          "width": 23.75,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "Грузоотправитель",
+        "bbox_percent": {
+          "x": 3.8125,
+          "y": 16.12,
+          "width": 13.375,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "Juniper Foundry Components",
+        "bbox_percent": {
+          "x": 3.875,
+          "y": 17.9007,
+          "width": 27.125,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "Грузополучатель",
+        "bbox_percent": {
+          "x": 3.9375,
+          "y": 21.8369,
+          "width": 12.625,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "Demo Import Services 110",
+        "bbox_percent": {
+          "x": 3.875,
+          "y": 23.5708,
+          "width": 24.875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Ящики (шт.)",
+        "bbox_percent": {
+          "x": 5.9375,
+          "y": 31.5839,
+          "width": 9.5,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "Артикул",
+        "bbox_percent": {
+          "x": 19.8125,
+          "y": 31.537,
+          "width": 6.75,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "Наименование",
+        "bbox_percent": {
+          "x": 38.3125,
+          "y": 31.5839,
+          "width": 11.9375,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "Кол-во (шт.)",
+        "bbox_percent": {
+          "x": 59.9375,
+          "y": 31.537,
+          "width": 9.8125,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "Брутто (кг)",
+        "bbox_percent": {
+          "x": 72.875,
+          "y": 31.5839,
+          "width": 8.625,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "Нетто (кг)",
+        "bbox_percent": {
+          "x": 85.8125,
+          "y": 31.537,
+          "width": 7.75,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "15",
+        "bbox_percent": {
+          "x": 9.5,
+          "y": 34.911,
+          "width": 2.375,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "SC10-01",
+        "bbox_percent": {
+          "x": 19.8125,
+          "y": 34.9578,
+          "width": 7.0625,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "Шайба упорная",
+        "bbox_percent": {
+          "x": 30.1875,
+          "y": 35.0984,
+          "width": 12.0625,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "159",
+        "bbox_percent": {
+          "x": 63.1875,
+          "y": 34.9578,
+          "width": 3.25,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "25,46",
+        "bbox_percent": {
+          "x": 74.9375,
+          "y": 35.0047,
+          "width": 4.8125,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "23,45",
+        "bbox_percent": {
+          "x": 87.25,
+          "y": 35.0047,
+          "width": 4.9375,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "11",
+        "bbox_percent": {
+          "x": 9.5625,
+          "y": 38.7067,
+          "width": 2.125,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC10-02",
+        "bbox_percent": {
+          "x": 19.875,
+          "y": 38.6598,
+          "width": 7.1875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Кабельный ввод",
+        "bbox_percent": {
+          "x": 30.0,
+          "y": 38.8004,
+          "width": 13.125,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "54",
+        "bbox_percent": {
+          "x": 63.8125,
+          "y": 38.7067,
+          "width": 2.3125,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "53,33",
+        "bbox_percent": {
+          "x": 75.0,
+          "y": 38.7535,
+          "width": 4.625,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "48,60",
+        "bbox_percent": {
+          "x": 87.25,
+          "y": 38.6598,
+          "width": 5.0,
+          "height": 0.9372
+        }
+      },
+      {
+        "text": "11",
+        "bbox_percent": {
+          "x": 9.5,
+          "y": 42.4555,
+          "width": 2.125,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC10-03",
+        "bbox_percent": {
+          "x": 19.8125,
+          "y": 42.4086,
+          "width": 7.125,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Кронштейн крепёжный",
+        "bbox_percent": {
+          "x": 30.125,
+          "y": 42.6429,
+          "width": 17.6875,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "286",
+        "bbox_percent": {
+          "x": 63.1875,
+          "y": 42.4555,
+          "width": 3.375,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "40,47",
+        "bbox_percent": {
+          "x": 74.875,
+          "y": 42.5023,
+          "width": 4.75,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "37,20",
+        "bbox_percent": {
+          "x": 87.25,
+          "y": 42.5023,
+          "width": 4.875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "4",
+        "bbox_percent": {
+          "x": 9.875,
+          "y": 46.2512,
+          "width": 1.5625,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC10-04",
+        "bbox_percent": {
+          "x": 19.8125,
+          "y": 46.1575,
+          "width": 7.125,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Вставка муфты",
+        "bbox_percent": {
+          "x": 30.0625,
+          "y": 46.3449,
+          "width": 12.3125,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "418",
+        "bbox_percent": {
+          "x": 63.1875,
+          "y": 46.2043,
+          "width": 3.1875,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "79,52",
+        "bbox_percent": {
+          "x": 74.9375,
+          "y": 46.2512,
+          "width": 4.75,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "75,84",
+        "bbox_percent": {
+          "x": 87.4375,
+          "y": 46.2512,
+          "width": 4.6875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "11",
+        "bbox_percent": {
+          "x": 9.5,
+          "y": 49.9531,
+          "width": 2.125,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC10-05",
+        "bbox_percent": {
+          "x": 19.875,
+          "y": 49.9531,
+          "width": 7.3125,
+          "height": 0.9372
+        }
+      },
+      {
+        "text": "Кольцо проставочное",
+        "bbox_percent": {
+          "x": 29.75,
+          "y": 49.9531,
+          "width": 17.3125,
+          "height": 0.9372
+        }
+      },
+      {
+        "text": "413",
+        "bbox_percent": {
+          "x": 63.25,
+          "y": 49.9531,
+          "width": 3.3125,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "75,68",
+        "bbox_percent": {
+          "x": 75.0,
+          "y": 50.0,
+          "width": 4.75,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "73,02",
+        "bbox_percent": {
+          "x": 87.3125,
+          "y": 50.0,
+          "width": 4.75,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "6",
+        "bbox_percent": {
+          "x": 9.875,
+          "y": 53.7957,
+          "width": 1.5625,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "SC10-06",
+        "bbox_percent": {
+          "x": 19.875,
+          "y": 53.6551,
+          "width": 7.3125,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "Клеммная колодка",
+        "bbox_percent": {
+          "x": 30.0,
+          "y": 53.8894,
+          "width": 14.8125,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "320",
+        "bbox_percent": {
+          "x": 63.1875,
+          "y": 53.702,
+          "width": 3.375,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "46,10",
+        "bbox_percent": {
+          "x": 74.875,
+          "y": 53.7488,
+          "width": 4.625,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "39,21",
+        "bbox_percent": {
+          "x": 87.25,
+          "y": 53.7488,
+          "width": 4.75,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "SC10-07",
+        "bbox_percent": {
+          "x": 19.8125,
+          "y": 57.4508,
+          "width": 7.25,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "Крышка датчика",
+        "bbox_percent": {
+          "x": 30.0625,
+          "y": 57.5914,
+          "width": 13.0,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "56",
+        "bbox_percent": {
+          "x": 63.75,
+          "y": 57.4508,
+          "width": 2.4375,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "59,77",
+        "bbox_percent": {
+          "x": 74.875,
+          "y": 57.4977,
+          "width": 4.75,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "50,70",
+        "bbox_percent": {
+          "x": 87.1875,
+          "y": 57.4977,
+          "width": 4.8125,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "SC10-08",
+        "bbox_percent": {
+          "x": 19.875,
+          "y": 61.1528,
+          "width": 7.0625,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Выключатель концевой",
+        "bbox_percent": {
+          "x": 30.125,
+          "y": 61.3871,
+          "width": 18.375,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "308",
+        "bbox_percent": {
+          "x": 63.1875,
+          "y": 61.1996,
+          "width": 3.375,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "47,52",
+        "bbox_percent": {
+          "x": 75.0,
+          "y": 61.2465,
+          "width": 4.625,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "42,45",
+        "bbox_percent": {
+          "x": 87.375,
+          "y": 61.2465,
+          "width": 4.75,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "66.0",
+        "bbox_percent": {
+          "x": 8.8125,
+          "y": 64.6204,
+          "width": 3.625,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Итого",
+        "bbox_percent": {
+          "x": 30.0625,
+          "y": 64.7142,
+          "width": 5.125,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "2014.0",
+        "bbox_percent": {
+          "x": 61.9375,
+          "y": 64.6204,
+          "width": 5.6875,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "427,85",
+        "bbox_percent": {
+          "x": 74.5,
+          "y": 64.6204,
+          "width": 5.6875,
+          "height": 0.9372
+        }
+      },
+      {
+        "text": "390,47",
+        "bbox_percent": {
+          "x": 86.75,
+          "y": 64.6204,
+          "width": 5.75,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "Учебный образец",
+        "bbox_percent": {
+          "x": 4.0,
+          "y": 69.5876,
+          "width": 10.8125,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "SYNTHETIC / NOT FOR SHIPPING",
+        "bbox_percent": {
+          "x": 43.8125,
+          "y": 98.8285,
+          "width": 12.375,
+          "height": 0.328
+        }
+      }
+    ],
+    "tables": [
+      {
+        "row_count": 10,
+        "column_count": 6,
+        "bbox_percent": {
+          "x": 3.8125,
+          "y": 30.3187,
+          "width": 92.125,
+          "height": 36.6917
+        },
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Ящики (шт.)",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 30.3187,
+              "width": 12.875,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Артикул",
+            "bbox_percent": {
+              "x": 16.9375,
+              "y": 30.3187,
+              "width": 12.75,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Наименование",
+            "bbox_percent": {
+              "x": 29.625,
+              "y": 30.3187,
+              "width": 29.0,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 0,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Кол-во (шт.)",
+            "bbox_percent": {
+              "x": 58.625,
+              "y": 30.3187,
+              "width": 12.1875,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 0,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Брутто (кг)",
+            "bbox_percent": {
+              "x": 70.8125,
+              "y": 30.3187,
+              "width": 12.375,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 0,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Нетто (кг)",
+            "bbox_percent": {
+              "x": 83.25,
+              "y": 30.3187,
+              "width": 12.375,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "15",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 33.6926,
+              "width": 12.875,
+              "height": 3.6082
+            }
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC10-01",
+            "bbox_percent": {
+              "x": 16.9375,
+              "y": 33.6926,
+              "width": 12.75,
+              "height": 3.6082
+            }
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Шайба упорная",
+            "bbox_percent": {
+              "x": 29.625,
+              "y": 33.6926,
+              "width": 29.0,
+              "height": 3.6082
+            }
+          },
+          {
+            "row": 1,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "159",
+            "bbox_percent": {
+              "x": 58.625,
+              "y": 33.6926,
+              "width": 12.1875,
+              "height": 3.6082
+            }
+          },
+          {
+            "row": 1,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "25,46",
+            "bbox_percent": {
+              "x": 70.8125,
+              "y": 33.6926,
+              "width": 12.375,
+              "height": 3.6082
+            }
+          },
+          {
+            "row": 1,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "23,45",
+            "bbox_percent": {
+              "x": 83.25,
+              "y": 33.6926,
+              "width": 12.375,
+              "height": 3.6082
+            }
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "11",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 37.3946,
+              "width": 12.875,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC10-02",
+            "bbox_percent": {
+              "x": 16.9375,
+              "y": 37.3946,
+              "width": 12.75,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Кабельный ввод",
+            "bbox_percent": {
+              "x": 29.625,
+              "y": 37.3946,
+              "width": 29.0,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 2,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "54",
+            "bbox_percent": {
+              "x": 58.625,
+              "y": 37.3946,
+              "width": 12.1875,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 2,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "53,33",
+            "bbox_percent": {
+              "x": 70.8125,
+              "y": 37.3946,
+              "width": 12.375,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 2,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "48,60",
+            "bbox_percent": {
+              "x": 83.25,
+              "y": 37.3946,
+              "width": 12.375,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "11",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 41.0965,
+              "width": 12.875,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC10-03",
+            "bbox_percent": {
+              "x": 16.9375,
+              "y": 41.0965,
+              "width": 12.75,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Кронштейн крепёжный",
+            "bbox_percent": {
+              "x": 29.625,
+              "y": 41.0965,
+              "width": 29.0,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 3,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "286",
+            "bbox_percent": {
+              "x": 58.625,
+              "y": 41.0965,
+              "width": 12.1875,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 3,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "40,47",
+            "bbox_percent": {
+              "x": 70.8125,
+              "y": 41.0965,
+              "width": 12.375,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 3,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "37,20",
+            "bbox_percent": {
+              "x": 83.25,
+              "y": 41.0965,
+              "width": 12.375,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 4,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "4",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 44.8454,
+              "width": 12.875,
+              "height": 3.8894
+            }
+          },
+          {
+            "row": 4,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC10-04",
+            "bbox_percent": {
+              "x": 16.9375,
+              "y": 44.8454,
+              "width": 12.75,
+              "height": 3.8894
+            }
+          },
+          {
+            "row": 4,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Вставка муфты",
+            "bbox_percent": {
+              "x": 29.625,
+              "y": 44.8454,
+              "width": 29.0,
+              "height": 3.8894
+            }
+          },
+          {
+            "row": 4,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "418",
+            "bbox_percent": {
+              "x": 58.625,
+              "y": 44.8454,
+              "width": 12.1875,
+              "height": 3.8894
+            }
+          },
+          {
+            "row": 4,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "79,52",
+            "bbox_percent": {
+              "x": 70.8125,
+              "y": 44.8454,
+              "width": 12.375,
+              "height": 3.8894
+            }
+          },
+          {
+            "row": 4,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "75,84",
+            "bbox_percent": {
+              "x": 83.25,
+              "y": 44.8454,
+              "width": 12.375,
+              "height": 3.8894
+            }
+          },
+          {
+            "row": 5,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "11",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 48.5005,
+              "width": 12.875,
+              "height": 3.9363
+            }
+          },
+          {
+            "row": 5,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC10-05",
+            "bbox_percent": {
+              "x": 16.9375,
+              "y": 48.5005,
+              "width": 12.75,
+              "height": 3.9363
+            }
+          },
+          {
+            "row": 5,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Кольцо проставочное",
+            "bbox_percent": {
+              "x": 29.625,
+              "y": 48.5005,
+              "width": 29.0,
+              "height": 3.9363
+            }
+          },
+          {
+            "row": 5,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "413",
+            "bbox_percent": {
+              "x": 58.625,
+              "y": 48.5005,
+              "width": 12.1875,
+              "height": 3.9363
+            }
+          },
+          {
+            "row": 5,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "75,68",
+            "bbox_percent": {
+              "x": 70.8125,
+              "y": 48.5005,
+              "width": 12.375,
+              "height": 3.9363
+            }
+          },
+          {
+            "row": 5,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "73,02",
+            "bbox_percent": {
+              "x": 83.25,
+              "y": 48.5005,
+              "width": 12.375,
+              "height": 3.9363
+            }
+          },
+          {
+            "row": 6,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "6",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 52.3899,
+              "width": 12.875,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 6,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC10-06",
+            "bbox_percent": {
+              "x": 16.9375,
+              "y": 52.3899,
+              "width": 12.75,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 6,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Клеммная колодка",
+            "bbox_percent": {
+              "x": 29.625,
+              "y": 52.3899,
+              "width": 29.0,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 6,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "320",
+            "bbox_percent": {
+              "x": 58.625,
+              "y": 52.3899,
+              "width": 12.1875,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 6,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "46,10",
+            "bbox_percent": {
+              "x": 70.8125,
+              "y": 52.3899,
+              "width": 12.375,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 6,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "39,21",
+            "bbox_percent": {
+              "x": 83.25,
+              "y": 52.3899,
+              "width": 12.375,
+              "height": 3.8425
+            }
+          },
+          {
+            "row": 7,
+            "column": 0,
+            "row_span": 2,
+            "column_span": 1,
+            "text": "",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 56.1856,
+              "width": 12.875,
+              "height": 7.5445
+            }
+          },
+          {
+            "row": 7,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC10-07",
+            "bbox_percent": {
+              "x": 16.9375,
+              "y": 56.1856,
+              "width": 12.75,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 7,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Крышка датчика",
+            "bbox_percent": {
+              "x": 29.625,
+              "y": 56.1856,
+              "width": 29.0,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 7,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "56",
+            "bbox_percent": {
+              "x": 58.625,
+              "y": 56.1856,
+              "width": 12.1875,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 7,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "59,77",
+            "bbox_percent": {
+              "x": 70.8125,
+              "y": 56.1856,
+              "width": 12.375,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 7,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "50,70",
+            "bbox_percent": {
+              "x": 83.25,
+              "y": 56.1856,
+              "width": 12.375,
+              "height": 3.7957
+            }
+          },
+          {
+            "row": 8,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC10-08",
+            "bbox_percent": {
+              "x": 16.9375,
+              "y": 59.747,
+              "width": 12.75,
+              "height": 3.9831
+            }
+          },
+          {
+            "row": 8,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Выключатель концевой",
+            "bbox_percent": {
+              "x": 29.625,
+              "y": 59.747,
+              "width": 29.0,
+              "height": 3.9831
+            }
+          },
+          {
+            "row": 8,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "308",
+            "bbox_percent": {
+              "x": 58.625,
+              "y": 59.747,
+              "width": 12.1875,
+              "height": 3.9831
+            }
+          },
+          {
+            "row": 8,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "47,52",
+            "bbox_percent": {
+              "x": 70.8125,
+              "y": 59.747,
+              "width": 12.375,
+              "height": 3.9831
+            }
+          },
+          {
+            "row": 8,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "42,45",
+            "bbox_percent": {
+              "x": 83.25,
+              "y": 59.747,
+              "width": 12.375,
+              "height": 3.9831
+            }
+          },
+          {
+            "row": 9,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "66.0",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 63.6364,
+              "width": 12.875,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 9,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "",
+            "bbox_percent": {
+              "x": 16.9375,
+              "y": 63.6364,
+              "width": 12.75,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 9,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Итого",
+            "bbox_percent": {
+              "x": 29.625,
+              "y": 63.6364,
+              "width": 29.0,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 9,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "2014.0",
+            "bbox_percent": {
+              "x": 58.625,
+              "y": 63.6364,
+              "width": 12.1875,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 9,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "427,85",
+            "bbox_percent": {
+              "x": 70.8125,
+              "y": 63.6364,
+              "width": 12.375,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 9,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "390,47",
+            "bbox_percent": {
+              "x": 83.25,
+              "y": 63.6364,
+              "width": 12.375,
+              "height": 3.3271
+            }
+          }
+        ]
+      }
+    ],
+    "document_id": "shared_cartons_10.png"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "started_at": "2026-11-28T11:59:22.294700+00:00",
+  "response_id": "8a9acea7-c951-4182-a679-239f5034c306",
+  "finished_at": "2026-11-28T12:01:33.034248+00:00",
+  "usage": {
+    "input_tokens": 41527,
+    "input_tokens_details": {
+      "cache_write_tokens": null,
+      "cached_tokens": 16384,
+      "tool_tokens": 0
+    },
+    "output_tokens": 16739,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 58266
+  }
+}

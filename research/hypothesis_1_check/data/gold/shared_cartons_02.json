@@ -1,0 +1,619 @@
+{
+  "document_id": "shared_cartons_02",
+  "image": "shared_cartons_02.png",
+  "expected_output": {
+    "sender": "Birch Axis Components",
+    "consignee": "Demo Import Services 102",
+    "items": [
+      {
+        "item_article": "SC02-01",
+        "item_description": "Thrust washer",
+        "item_quantity": {
+          "value": 280,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 55.57,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 61.33,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 8,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC02-02",
+        "item_description": "Coupling insert",
+        "item_quantity": {
+          "value": 123,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 8.26,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 14.93,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC02-03",
+        "item_description": "Limit switch",
+        "item_quantity": {
+          "value": 253,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 71.78,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 79.52,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC02-04",
+        "item_description": "Spacer ring",
+        "item_quantity": {
+          "value": 145,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 56.36,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 57.08,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 4,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC02-05",
+        "item_description": "Valve sleeve",
+        "item_quantity": {
+          "value": 61,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 41.51,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 49.44,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 7,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC02-06",
+        "item_description": "Retaining plate",
+        "item_quantity": {
+          "value": 34,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 32.84,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 36.48,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 15,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC02-07",
+        "item_description": "Guide roller",
+        "item_quantity": {
+          "value": 259,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 35.81,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 41.87,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 11,
+          "unit": "box"
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 1155.0,
+        "unit": "pcs"
+      },
+      "item_boxes_count_total": {
+        "value": 55.0,
+        "unit": "box"
+      },
+      "total_net_weight": {
+        "value": 302.13,
+        "unit": "kg"
+      },
+      "total_gross_weight": {
+        "value": 340.65,
+        "unit": "kg"
+      }
+    }
+  },
+  "evidence": {
+    "items": [
+      {
+        "item_article": {
+          "text": "SC02-01",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 26.804123711340207,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Thrust washer",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 26.804123711340207,
+            "width": 10.29510498046875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "280",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 26.804123711340207,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "8",
+          "bbox_percent": {
+            "x": 65.67312622070312,
+            "y": 26.804123711340207,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "55.57",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 26.804123711340207,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "61.33",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 26.804123711340207,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC02-02",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 31.021555763823805,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Coupling insert",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 31.021555763823805,
+            "width": 10.83941650390625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "123",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 31.021555763823805,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "8.26",
+          "bbox_percent": {
+            "x": 76.91864013671875,
+            "y": 31.021555763823805,
+            "width": 3.1627197265624996,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "14.93",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 31.021555763823805,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC02-03",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 35.23898781630741,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Limit switch",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 35.23898781630741,
+            "width": 8.39715576171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "253",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 35.23898781630741,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "71.78",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 35.23898781630741,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "79.52",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 35.23898781630741,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC02-04",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 39.456419868791,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Spacer ring",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 39.456419868791,
+            "width": 8.30987548828125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "145",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 39.456419868791,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "4",
+          "bbox_percent": {
+            "x": 65.67312622070312,
+            "y": 39.456419868791,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "56.36",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 39.456419868791,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "57.08",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 39.456419868791,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC02-05",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 43.673851921274604,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Valve sleeve",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 43.673851921274604,
+            "width": 9.213623046875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "61",
+          "bbox_percent": {
+            "x": 52.34625244140625,
+            "y": 43.673851921274604,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "7",
+          "bbox_percent": {
+            "x": 65.67312622070312,
+            "y": 43.673851921274604,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "41.51",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 43.673851921274604,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "49.44",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 43.673851921274604,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC02-06",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 47.891283973758206,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Retaining plate",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 47.891283973758206,
+            "width": 10.84100341796875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "34",
+          "bbox_percent": {
+            "x": 52.34625244140625,
+            "y": 47.891283973758206,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "15",
+          "bbox_percent": {
+            "x": 65.22125244140625,
+            "y": 47.891283973758206,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "32.84",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 47.891283973758206,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "36.48",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 47.891283973758206,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC02-07",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 52.108716026241794,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Guide roller",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 52.108716026241794,
+            "width": 8.3995361328125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "259",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 52.108716026241794,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "11",
+          "bbox_percent": {
+            "x": 65.22125244140625,
+            "y": 52.108716026241794,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "35.81",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 52.108716026241794,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "41.87",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 52.108716026241794,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "text": "1155.0",
+        "bbox_percent": {
+          "x": 50.764892578125,
+          "y": 55.763823805060916,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "item_boxes_count_total": {
+        "text": "55.0",
+        "bbox_percent": {
+          "x": 64.54364013671875,
+          "y": 55.763823805060916,
+          "width": 3.1627197265624996,
+          "height": 1.143410994611059
+        }
+      },
+      "total_net_weight": {
+        "text": "302.13",
+        "bbox_percent": {
+          "x": 76.014892578125,
+          "y": 55.763823805060916,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_gross_weight": {
+        "text": "340.65",
+        "bbox_percent": {
+          "x": 87.514892578125,
+          "y": 55.763823805060916,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      }
+    },
+    "sender": {
+      "text": "Birch Axis Components",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 13.402061855670103,
+        "width": 20.7861328125,
+        "height": 1.4072750702905341
+      }
+    },
+    "consignee": {
+      "text": "Demo Import Services 102",
+      "bbox_percent": {
+        "x": 52.5,
+        "y": 13.402061855670103,
+        "width": 23.67578125,
+        "height": 1.4072750702905341
+      }
+    }
+  },
+  "document_fields": {
+    "invoice_number": "DEMO-PL-4602",
+    "document_date": "2026-11-05"
+  },
+  "group_annotations": [
+    {
+      "rows_1based": [
+        2,
+        3
+      ],
+      "item_boxes_count": {
+        "value": 10,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "10",
+        "bbox_percent": {
+          "x": 65.1517333984375,
+          "y": 33.177132146204315,
+          "width": 1.946533203125,
+          "height": 1.2313656865042175
+        }
+      }
+    }
+  ]
+}

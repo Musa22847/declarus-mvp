@@ -1,0 +1,752 @@
+{
+  "document_id": "shared_cartons_08",
+  "image": "shared_cartons_08.png",
+  "expected_output": {
+    "sender": "Harbor Circuit Components",
+    "consignee": "Demo Import Services 108",
+    "items": [
+      {
+        "item_article": "SC08-01",
+        "item_description": "Выключатель концевой",
+        "item_quantity": {
+          "value": 110,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 9.42,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 17.4,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 1,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC08-02",
+        "item_description": "Клеммная колодка",
+        "item_quantity": {
+          "value": 317,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 12.96,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 22.4,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 4,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC08-03",
+        "item_description": "Кабельный ввод",
+        "item_quantity": {
+          "value": 87,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 72.35,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 79.21,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC08-04",
+        "item_description": "Корпус подшипника",
+        "item_quantity": {
+          "value": 147,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 63.74,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 66.06,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC08-05",
+        "item_description": "Пластина прижимная",
+        "item_quantity": {
+          "value": 182,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 50.44,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 55.47,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 2,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC08-06",
+        "item_description": "Ролик направляющий",
+        "item_quantity": {
+          "value": 27,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 14.84,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 17.03,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 12,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC08-07",
+        "item_description": "Кольцо проставочное",
+        "item_quantity": {
+          "value": 340,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 27.76,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 30.23,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC08-08",
+        "item_description": "Вставка муфты",
+        "item_quantity": {
+          "value": 282,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 70.13,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 72.91,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC08-09",
+        "item_description": "Крышка датчика",
+        "item_quantity": {
+          "value": 328,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 8.74,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 13.46,
+          "unit": "kg"
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 1820.0,
+        "unit": "pcs"
+      },
+      "item_boxes_count_total": {
+        "value": 38.0,
+        "unit": "box"
+      },
+      "total_net_weight": {
+        "value": 330.38,
+        "unit": "kg"
+      },
+      "total_gross_weight": {
+        "value": 374.17,
+        "unit": "kg"
+      }
+    }
+  },
+  "evidence": {
+    "items": [
+      {
+        "item_boxes_count": {
+          "text": "1",
+          "bbox_percent": {
+            "x": 10.173126220703125,
+            "y": 35.00468603561387,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC08-01",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 35.00468603561387,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Выключатель концевой",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 35.00468603561387,
+            "width": 17.795654296875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "110",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 35.00468603561387,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "17,40",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 35.00468603561387,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "9,42",
+          "bbox_percent": {
+            "x": 88.04364013671875,
+            "y": 35.00468603561387,
+            "width": 3.1627197265624996,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_boxes_count": {
+          "text": "4",
+          "bbox_percent": {
+            "x": 10.173126220703125,
+            "y": 38.753514526710404,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC08-02",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 38.753514526710404,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Клеммная колодка",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 38.753514526710404,
+            "width": 14.194946289062498,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "317",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 38.753514526710404,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "22,40",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 38.753514526710404,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "12,96",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 38.753514526710404,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC08-03",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 42.502343017806936,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Кабельный ввод",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 42.502343017806936,
+            "width": 12.482666015625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "87",
+          "bbox_percent": {
+            "x": 63.97125244140624,
+            "y": 42.502343017806936,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "79,21",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 42.502343017806936,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "72,35",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 42.502343017806936,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC08-04",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 46.25117150890347,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Корпус подшипника",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 46.25117150890347,
+            "width": 14.9534912109375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "147",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 46.25117150890347,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "66,06",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 46.25117150890347,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "63,74",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 46.25117150890347,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_boxes_count": {
+          "text": "2",
+          "bbox_percent": {
+            "x": 10.173126220703125,
+            "y": 50.0,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC08-05",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 50.0,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Пластина прижимная",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 50.0,
+            "width": 16.221435546875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "182",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 50.0,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "55,47",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 50.0,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "50,44",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 50.0,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_boxes_count": {
+          "text": "12",
+          "bbox_percent": {
+            "x": 9.72125244140625,
+            "y": 53.74882849109653,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_article": {
+          "text": "SC08-06",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 53.74882849109653,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Ролик направляющий",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 53.74882849109653,
+            "width": 16.55706787109375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "27",
+          "bbox_percent": {
+            "x": 63.97125244140624,
+            "y": 53.74882849109653,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "17,03",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 53.74882849109653,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "14,84",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 53.74882849109653,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC08-07",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 57.49765698219307,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Кольцо проставочное",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 57.49765698219307,
+            "width": 16.3975830078125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "340",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 57.49765698219307,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "30,23",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 57.49765698219307,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "27,76",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 57.49765698219307,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC08-08",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 61.2464854732896,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Вставка муфты",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 61.2464854732896,
+            "width": 11.6527099609375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "282",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 61.2464854732896,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "72,91",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 61.2464854732896,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "70,13",
+          "bbox_percent": {
+            "x": 87.59176635742188,
+            "y": 61.2464854732896,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC08-09",
+          "bbox_percent": {
+            "x": 20.168243408203125,
+            "y": 64.99531396438613,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Крышка датчика",
+          "bbox_percent": {
+            "x": 30.375000000000004,
+            "y": 64.99531396438613,
+            "width": 12.35333251953125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "328",
+          "bbox_percent": {
+            "x": 63.519378662109375,
+            "y": 64.99531396438613,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "13,46",
+          "bbox_percent": {
+            "x": 75.21676635742188,
+            "y": 64.99531396438613,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "8,74",
+          "bbox_percent": {
+            "x": 88.04364013671875,
+            "y": 64.99531396438613,
+            "width": 3.1627197265624996,
+            "height": 1.143410994611059
+          }
+        }
+      }
+    ],
+    "totals": {
+      "item_boxes_count_total": {
+        "text": "38.0",
+        "bbox_percent": {
+          "x": 9.04364013671875,
+          "y": 68.41611996251171,
+          "width": 3.1627197265624996,
+          "height": 1.143410994611059
+        }
+      },
+      "total_quantity": {
+        "text": "1820.0",
+        "bbox_percent": {
+          "x": 62.38989257812499,
+          "y": 68.41611996251171,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_gross_weight": {
+        "text": "374,17",
+        "bbox_percent": {
+          "x": 74.764892578125,
+          "y": 68.41611996251171,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_net_weight": {
+        "text": "330,38",
+        "bbox_percent": {
+          "x": 87.139892578125,
+          "y": 68.41611996251171,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      }
+    },
+    "sender": {
+      "text": "Harbor Circuit Components",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 17.713214620431113,
+        "width": 24.2314453125,
+        "height": 1.4072750702905341
+      }
+    },
+    "consignee": {
+      "text": "Demo Import Services 108",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 23.430178069353328,
+        "width": 23.67578125,
+        "height": 1.4072750702905341
+      }
+    }
+  },
+  "document_fields": {
+    "invoice_number": "DEMO-PL-4608",
+    "document_date": "2026-11-11"
+  },
+  "group_annotations": [
+    {
+      "rows_1based": [
+        3,
+        4
+      ],
+      "item_boxes_count": {
+        "value": 10,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "10",
+        "bbox_percent": {
+          "x": 9.6517333984375,
+          "y": 44.42361761949391,
+          "width": 1.946533203125,
+          "height": 1.2313656865042175
+        }
+      }
+    },
+    {
+      "rows_1based": [
+        7,
+        8,
+        9
+      ],
+      "item_boxes_count": {
+        "value": 9,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "9",
+        "bbox_percent": {
+          "x": 10.13836669921875,
+          "y": 61.293345829428304,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    }
+  ]
+}

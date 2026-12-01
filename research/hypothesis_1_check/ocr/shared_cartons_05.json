@@ -1,0 +1,1517 @@
+{
+  "image_sha256": "d7317c7ed6933d6e6bce2c8e9759493ed6a3727702e76587155ec6bb0a74d98d",
+  "ocr": {
+    "page": 1,
+    "page_size_px": {
+      "width": 1600,
+      "height": 2134
+    },
+    "full_text": "PACKING LIST\nDEMO-PL-4605\nEXPORTER\nCONSIGNEE\nEmber Metal Components\nDemo Import Services 105\nDate 2026-11-08\nPart number\nItem description\nQuantity (pcs)\nCartons\nNet weight\n(kg)\nGross weight\n(kg)\nSC05-01\nCable gland\n173\n14\n9.25\n14.80\nSC05-02\nGuide roller\n148\n14\n6.74\n15.65\nSC05-03\nSpacer ring\n373\n10\n72.47\n81.38\nSC05-04\nCoupling insert\n132\n24.72\n28.29\nSC05-05\nThrust washer\n296\n6.79\n12.22\nSC05-06\nValve sleeve\n24\n9\n31.20\n37.46\nSC05-07\nTerminal block\n217\n59.16\n66.11\nSC05-08\nMounting bracket\n216\n13\n28.23\n37.62\nSC05-09\nBearing housing\n157\n14\n23.72\n30.34\nTotal\n1736.0\n78.0\n262.28\n323.87\nSample for extraction evaluation\nSYNTHETIC / NOT FOR SHIPPING\n",
+    "lines": [
+      {
+        "text": "PACKING LIST",
+        "bbox_percent": {
+          "x": 5.5,
+          "y": 5.1078,
+          "width": 22.125,
+          "height": 1.3121
+        }
+      },
+      {
+        "text": "DEMO-PL-4605",
+        "bbox_percent": {
+          "x": 81.625,
+          "y": 5.7638,
+          "width": 12.3125,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "EXPORTER",
+        "bbox_percent": {
+          "x": 3.9375,
+          "y": 11.2933,
+          "width": 8.0,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "CONSIGNEE",
+        "bbox_percent": {
+          "x": 52.1875,
+          "y": 11.2933,
+          "width": 8.9375,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "Ember Metal Components",
+        "bbox_percent": {
+          "x": 3.625,
+          "y": 13.4958,
+          "width": 24.5,
+          "height": 0.9372
+        }
+      },
+      {
+        "text": "Demo Import Services 105",
+        "bbox_percent": {
+          "x": 52.125,
+          "y": 13.5426,
+          "width": 24.4375,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Date 2026-11-08",
+        "bbox_percent": {
+          "x": 3.875,
+          "y": 17.9007,
+          "width": 12.0625,
+          "height": 0.8903
+        }
+      },
+      {
+        "text": "Part number",
+        "bbox_percent": {
+          "x": 5.125,
+          "y": 23.0553,
+          "width": 9.5625,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Item description",
+        "bbox_percent": {
+          "x": 25.0625,
+          "y": 23.1022,
+          "width": 12.4375,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "Quantity (pcs)",
+        "bbox_percent": {
+          "x": 47.75,
+          "y": 23.1022,
+          "width": 10.8125,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Cartons",
+        "bbox_percent": {
+          "x": 62.9375,
+          "y": 23.1022,
+          "width": 6.0625,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "Net weight",
+        "bbox_percent": {
+          "x": 74.375,
+          "y": 23.149,
+          "width": 8.375,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "(kg)",
+        "bbox_percent": {
+          "x": 76.8125,
+          "y": 24.4611,
+          "width": 3.375,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "Gross weight",
+        "bbox_percent": {
+          "x": 84.875,
+          "y": 23.149,
+          "width": 10.25,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "(kg)",
+        "bbox_percent": {
+          "x": 88.3125,
+          "y": 24.4611,
+          "width": 3.4375,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "SC05-01",
+        "bbox_percent": {
+          "x": 6.5625,
+          "y": 26.7573,
+          "width": 6.875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Cable gland",
+        "bbox_percent": {
+          "x": 15.875,
+          "y": 26.851,
+          "width": 9.25,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "173",
+        "bbox_percent": {
+          "x": 51.625,
+          "y": 26.7573,
+          "width": 3.1875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "14",
+        "bbox_percent": {
+          "x": 64.875,
+          "y": 26.7573,
+          "width": 2.4375,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "9.25",
+        "bbox_percent": {
+          "x": 76.75,
+          "y": 26.7573,
+          "width": 3.75,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "14.80",
+        "bbox_percent": {
+          "x": 87.75,
+          "y": 26.8041,
+          "width": 4.8125,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC05-02",
+        "bbox_percent": {
+          "x": 6.5625,
+          "y": 30.9747,
+          "width": 6.875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Guide roller",
+        "bbox_percent": {
+          "x": 15.8125,
+          "y": 31.0684,
+          "width": 9.0625,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "148",
+        "bbox_percent": {
+          "x": 51.5625,
+          "y": 31.0216,
+          "width": 3.375,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "14",
+        "bbox_percent": {
+          "x": 64.8125,
+          "y": 31.0216,
+          "width": 2.5,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "6.74",
+        "bbox_percent": {
+          "x": 76.6875,
+          "y": 30.9278,
+          "width": 3.8125,
+          "height": 0.8903
+        }
+      },
+      {
+        "text": "15.65",
+        "bbox_percent": {
+          "x": 87.75,
+          "y": 31.0216,
+          "width": 4.6875,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC05-03",
+        "bbox_percent": {
+          "x": 6.4375,
+          "y": 35.1921,
+          "width": 6.875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Spacer ring",
+        "bbox_percent": {
+          "x": 15.5625,
+          "y": 35.2858,
+          "width": 9.1875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "373",
+        "bbox_percent": {
+          "x": 51.5625,
+          "y": 35.1921,
+          "width": 3.25,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "10",
+        "bbox_percent": {
+          "x": 64.9375,
+          "y": 35.1453,
+          "width": 2.625,
+          "height": 0.8903
+        }
+      },
+      {
+        "text": "72.47",
+        "bbox_percent": {
+          "x": 76.1875,
+          "y": 35.1921,
+          "width": 4.6875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "81.38",
+        "bbox_percent": {
+          "x": 87.625,
+          "y": 35.239,
+          "width": 4.75,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC05-04",
+        "bbox_percent": {
+          "x": 6.375,
+          "y": 39.4564,
+          "width": 7.1875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Coupling insert",
+        "bbox_percent": {
+          "x": 15.5625,
+          "y": 39.4564,
+          "width": 11.8125,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "132",
+        "bbox_percent": {
+          "x": 51.625,
+          "y": 39.3627,
+          "width": 3.3125,
+          "height": 0.8903
+        }
+      },
+      {
+        "text": "24.72",
+        "bbox_percent": {
+          "x": 76.125,
+          "y": 39.4564,
+          "width": 4.6875,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "28.29",
+        "bbox_percent": {
+          "x": 87.625,
+          "y": 39.4564,
+          "width": 4.875,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC05-05",
+        "bbox_percent": {
+          "x": 6.5625,
+          "y": 43.627,
+          "width": 6.875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Thrust washer",
+        "bbox_percent": {
+          "x": 15.6875,
+          "y": 43.7676,
+          "width": 11.125,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "296",
+        "bbox_percent": {
+          "x": 51.5625,
+          "y": 43.627,
+          "width": 3.375,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "6.79",
+        "bbox_percent": {
+          "x": 76.75,
+          "y": 43.627,
+          "width": 3.8125,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "12.22",
+        "bbox_percent": {
+          "x": 87.75,
+          "y": 43.627,
+          "width": 4.6875,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "SC05-06",
+        "bbox_percent": {
+          "x": 6.375,
+          "y": 47.8444,
+          "width": 7.1875,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "Valve sleeve",
+        "bbox_percent": {
+          "x": 15.625,
+          "y": 47.8444,
+          "width": 10.1875,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "24",
+        "bbox_percent": {
+          "x": 52.0625,
+          "y": 47.8444,
+          "width": 2.375,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "9",
+        "bbox_percent": {
+          "x": 65.375,
+          "y": 47.8913,
+          "width": 1.625,
+          "height": 0.8903
+        }
+      },
+      {
+        "text": "31.20",
+        "bbox_percent": {
+          "x": 76.125,
+          "y": 47.8913,
+          "width": 4.9375,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "37.46",
+        "bbox_percent": {
+          "x": 87.6875,
+          "y": 47.8913,
+          "width": 4.875,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC05-07",
+        "bbox_percent": {
+          "x": 6.5625,
+          "y": 52.0619,
+          "width": 6.9375,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Terminal block",
+        "bbox_percent": {
+          "x": 15.625,
+          "y": 52.2024,
+          "width": 11.3125,
+          "height": 0.656
+        }
+      },
+      {
+        "text": "217",
+        "bbox_percent": {
+          "x": 51.5,
+          "y": 52.0619,
+          "width": 3.4375,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "59.16",
+        "bbox_percent": {
+          "x": 76.0625,
+          "y": 52.1087,
+          "width": 4.9375,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "66.11",
+        "bbox_percent": {
+          "x": 87.625,
+          "y": 52.1087,
+          "width": 4.875,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC05-08",
+        "bbox_percent": {
+          "x": 6.375,
+          "y": 56.3261,
+          "width": 7.1875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "Mounting bracket",
+        "bbox_percent": {
+          "x": 15.5,
+          "y": 56.3261,
+          "width": 13.5,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "216",
+        "bbox_percent": {
+          "x": 51.5,
+          "y": 56.2793,
+          "width": 3.4375,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "13",
+        "bbox_percent": {
+          "x": 65.0,
+          "y": 56.2324,
+          "width": 2.375,
+          "height": 0.9372
+        }
+      },
+      {
+        "text": "28.23",
+        "bbox_percent": {
+          "x": 76.1875,
+          "y": 56.2793,
+          "width": 4.6875,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "37.62",
+        "bbox_percent": {
+          "x": 87.625,
+          "y": 56.3261,
+          "width": 4.8125,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "SC05-09",
+        "bbox_percent": {
+          "x": 6.25,
+          "y": 60.4967,
+          "width": 7.3125,
+          "height": 0.9372
+        }
+      },
+      {
+        "text": "Bearing housing",
+        "bbox_percent": {
+          "x": 15.5625,
+          "y": 60.4967,
+          "width": 12.8125,
+          "height": 0.9372
+        }
+      },
+      {
+        "text": "157",
+        "bbox_percent": {
+          "x": 51.625,
+          "y": 60.4967,
+          "width": 3.375,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "14",
+        "bbox_percent": {
+          "x": 65.0,
+          "y": 60.5436,
+          "width": 2.375,
+          "height": 0.7498
+        }
+      },
+      {
+        "text": "23.72",
+        "bbox_percent": {
+          "x": 76.1875,
+          "y": 60.4967,
+          "width": 4.6875,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "30.34",
+        "bbox_percent": {
+          "x": 87.5625,
+          "y": 60.4967,
+          "width": 4.875,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "Total",
+        "bbox_percent": {
+          "x": 15.6875,
+          "y": 64.2455,
+          "width": 4.8125,
+          "height": 0.7029
+        }
+      },
+      {
+        "text": "1736.0",
+        "bbox_percent": {
+          "x": 50.4375,
+          "y": 64.1518,
+          "width": 5.5,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "78.0",
+        "bbox_percent": {
+          "x": 64.25,
+          "y": 64.1518,
+          "width": 3.6875,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "262.28",
+        "bbox_percent": {
+          "x": 75.6875,
+          "y": 64.1518,
+          "width": 5.5625,
+          "height": 0.7966
+        }
+      },
+      {
+        "text": "323.87",
+        "bbox_percent": {
+          "x": 87.1875,
+          "y": 64.1518,
+          "width": 5.625,
+          "height": 0.8435
+        }
+      },
+      {
+        "text": "Sample for extraction evaluation",
+        "bbox_percent": {
+          "x": 3.9375,
+          "y": 69.2127,
+          "width": 18.375,
+          "height": 0.5623
+        }
+      },
+      {
+        "text": "SYNTHETIC / NOT FOR SHIPPING",
+        "bbox_percent": {
+          "x": 43.8125,
+          "y": 98.8285,
+          "width": 12.375,
+          "height": 0.328
+        }
+      }
+    ],
+    "tables": [
+      {
+        "row_count": 11,
+        "column_count": 6,
+        "bbox_percent": {
+          "x": 3.75,
+          "y": 21.9306,
+          "width": 92.5625,
+          "height": 44.6579
+        },
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Part number",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 21.9306,
+              "width": 11.375,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Item description",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 21.9306,
+              "width": 31.4375,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Quantity (pcs)",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 21.9306,
+              "width": 12.4375,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 0,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Cartons",
+            "bbox_percent": {
+              "x": 59.25,
+              "y": 21.9306,
+              "width": 13.25,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 0,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Net weight\n(kg)",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 21.9306,
+              "width": 11.4375,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 0,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Gross weight\n(kg)",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 21.9306,
+              "width": 11.5625,
+              "height": 3.3271
+            }
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC05-01",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 25.1172,
+              "width": 11.375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Cable gland",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 25.1172,
+              "width": 31.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "173",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 25.1172,
+              "width": 12.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 1,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "14",
+            "bbox_percent": {
+              "x": 59.25,
+              "y": 25.1172,
+              "width": 13.25,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 1,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "9.25",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 25.1172,
+              "width": 11.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 1,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "14.80",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 25.1172,
+              "width": 11.5625,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC05-02",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 29.3814,
+              "width": 11.375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Guide roller",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 29.3814,
+              "width": 31.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "148",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 29.3814,
+              "width": 12.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 2,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "14",
+            "bbox_percent": {
+              "x": 59.25,
+              "y": 29.3814,
+              "width": 13.25,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 2,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "6.74",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 29.3814,
+              "width": 11.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 2,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "15.65",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 29.3814,
+              "width": 11.5625,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC05-03",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 33.5989,
+              "width": 11.375,
+              "height": 4.4049
+            }
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Spacer ring",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 33.5989,
+              "width": 31.4375,
+              "height": 4.4049
+            }
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "373",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 33.5989,
+              "width": 12.4375,
+              "height": 4.4049
+            }
+          },
+          {
+            "row": 3,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "10",
+            "bbox_percent": {
+              "x": 59.25,
+              "y": 33.5989,
+              "width": 13.25,
+              "height": 4.4049
+            }
+          },
+          {
+            "row": 3,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "72.47",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 33.5989,
+              "width": 11.4375,
+              "height": 4.4049
+            }
+          },
+          {
+            "row": 3,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "81.38",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 33.5989,
+              "width": 11.5625,
+              "height": 4.4049
+            }
+          },
+          {
+            "row": 4,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC05-04",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 37.8632,
+              "width": 11.375,
+              "height": 4.2174
+            }
+          },
+          {
+            "row": 4,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Coupling insert",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 37.8632,
+              "width": 31.4375,
+              "height": 4.2174
+            }
+          },
+          {
+            "row": 4,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "132",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 37.8632,
+              "width": 12.4375,
+              "height": 4.2174
+            }
+          },
+          {
+            "row": 4,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "",
+            "bbox_percent": {
+              "x": 59.25,
+              "y": 37.8632,
+              "width": 13.25,
+              "height": 4.2174
+            }
+          },
+          {
+            "row": 4,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "24.72",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 37.8632,
+              "width": 11.4375,
+              "height": 4.2174
+            }
+          },
+          {
+            "row": 4,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "28.29",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 37.8632,
+              "width": 11.5625,
+              "height": 4.2174
+            }
+          },
+          {
+            "row": 5,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC05-05",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 41.9869,
+              "width": 11.375,
+              "height": 4.3112
+            }
+          },
+          {
+            "row": 5,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Thrust washer",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 41.9869,
+              "width": 31.4375,
+              "height": 4.3112
+            }
+          },
+          {
+            "row": 5,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "296",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 41.9869,
+              "width": 12.4375,
+              "height": 4.3112
+            }
+          },
+          {
+            "row": 5,
+            "column": 3,
+            "row_span": 3,
+            "column_span": 1,
+            "text": "9",
+            "bbox_percent": {
+              "x": 59.25,
+              "y": 41.9869,
+              "width": 13.25,
+              "height": 12.8866
+            }
+          },
+          {
+            "row": 5,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "6.79",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 41.9869,
+              "width": 11.4375,
+              "height": 4.3112
+            }
+          },
+          {
+            "row": 5,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "12.22",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 41.9869,
+              "width": 11.5625,
+              "height": 4.3112
+            }
+          },
+          {
+            "row": 6,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC05-06",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 46.2043,
+              "width": 11.375,
+              "height": 4.4517
+            }
+          },
+          {
+            "row": 6,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Valve sleeve",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 46.2043,
+              "width": 31.4375,
+              "height": 4.4517
+            }
+          },
+          {
+            "row": 6,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "24",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 46.2043,
+              "width": 12.4375,
+              "height": 4.4517
+            }
+          },
+          {
+            "row": 6,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "31.20",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 46.2043,
+              "width": 11.4375,
+              "height": 4.4517
+            }
+          },
+          {
+            "row": 6,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "37.46",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 46.2043,
+              "width": 11.5625,
+              "height": 4.4517
+            }
+          },
+          {
+            "row": 7,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC05-07",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 50.5623,
+              "width": 11.375,
+              "height": 4.3112
+            }
+          },
+          {
+            "row": 7,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Terminal block",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 50.5623,
+              "width": 31.4375,
+              "height": 4.3112
+            }
+          },
+          {
+            "row": 7,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "217",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 50.5623,
+              "width": 12.4375,
+              "height": 4.3112
+            }
+          },
+          {
+            "row": 7,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "59.16",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 50.5623,
+              "width": 11.4375,
+              "height": 4.3112
+            }
+          },
+          {
+            "row": 7,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "66.11",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 50.5623,
+              "width": 11.5625,
+              "height": 4.3112
+            }
+          },
+          {
+            "row": 8,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC05-08",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 54.7329,
+              "width": 11.375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 8,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Mounting bracket",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 54.7329,
+              "width": 31.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 8,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "216",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 54.7329,
+              "width": 12.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 8,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "13",
+            "bbox_percent": {
+              "x": 59.25,
+              "y": 54.7329,
+              "width": 13.25,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 8,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "28.23",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 54.7329,
+              "width": 11.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 8,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "37.62",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 54.7329,
+              "width": 11.5625,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 9,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "SC05-09",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 58.9035,
+              "width": 11.375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 9,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Bearing housing",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 58.9035,
+              "width": 31.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 9,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "157",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 58.9035,
+              "width": 12.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 9,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "14",
+            "bbox_percent": {
+              "x": 59.25,
+              "y": 58.9035,
+              "width": 13.25,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 9,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "23.72",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 58.9035,
+              "width": 11.4375,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 9,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "30.34",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 58.9035,
+              "width": 11.5625,
+              "height": 4.2643
+            }
+          },
+          {
+            "row": 10,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "",
+            "bbox_percent": {
+              "x": 4.0,
+              "y": 63.0272,
+              "width": 11.375,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 10,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Total",
+            "bbox_percent": {
+              "x": 15.5625,
+              "y": 63.0272,
+              "width": 31.4375,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 10,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "1736.0",
+            "bbox_percent": {
+              "x": 46.8125,
+              "y": 63.0272,
+              "width": 12.4375,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 10,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "78.0",
+            "bbox_percent": {
+              "x": 59.25,
+              "y": 63.0272,
+              "width": 13.25,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 10,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "262.28",
+            "bbox_percent": {
+              "x": 72.5,
+              "y": 63.0272,
+              "width": 11.4375,
+              "height": 3.4208
+            }
+          },
+          {
+            "row": 10,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "323.87",
+            "bbox_percent": {
+              "x": 83.9375,
+              "y": 63.0272,
+              "width": 11.5625,
+              "height": 3.4208
+            }
+          }
+        ]
+      }
+    ],
+    "document_id": "shared_cartons_05.png"
+  }
+}

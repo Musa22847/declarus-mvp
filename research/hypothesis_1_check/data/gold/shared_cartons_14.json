@@ -1,0 +1,512 @@
+{
+  "document_id": "shared_cartons_14",
+  "image": "shared_cartons_14.png",
+  "expected_output": {
+    "sender": "Nacre Instruments Components",
+    "consignee": "Demo Import Services 114",
+    "items": [
+      {
+        "item_article": "SC14-01",
+        "item_description": "Mounting bracket",
+        "item_quantity": {
+          "value": 10,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 39.46,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 41.15,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC14-02",
+        "item_description": "Spacer ring",
+        "item_quantity": {
+          "value": 346,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 9.92,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 11.5,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC14-03",
+        "item_description": "Valve sleeve",
+        "item_quantity": {
+          "value": 391,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 65.18,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 72.41,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC14-04",
+        "item_description": "Sensor cover",
+        "item_quantity": {
+          "value": 223,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 72.64,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 77.48,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC14-05",
+        "item_description": "Coupling insert",
+        "item_quantity": {
+          "value": 398,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 19.23,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 23.32,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC14-06",
+        "item_description": "Retaining plate",
+        "item_quantity": {
+          "value": 22,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 68.84,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 71.33,
+          "unit": "kg"
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 1390.0,
+        "unit": "pcs"
+      },
+      "item_boxes_count_total": {
+        "value": 8.0,
+        "unit": "box"
+      },
+      "total_net_weight": {
+        "value": 275.27,
+        "unit": "kg"
+      },
+      "total_gross_weight": {
+        "value": 297.19,
+        "unit": "kg"
+      }
+    }
+  },
+  "evidence": {
+    "items": [
+      {
+        "item_article": {
+          "text": "SC14-01",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 22.492970946579195,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Mounting bracket",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 22.492970946579195,
+            "width": 12.4652099609375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "39.46",
+          "bbox_percent": {
+            "x": 49.716766357421875,
+            "y": 22.492970946579195,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "41.15",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 22.492970946579195,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "10",
+          "bbox_percent": {
+            "x": 88.78375244140625,
+            "y": 22.492970946579195,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC14-02",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 27.085285848172447,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Spacer ring",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 27.085285848172447,
+            "width": 8.30987548828125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "9.92",
+          "bbox_percent": {
+            "x": 50.16864013671874,
+            "y": 27.085285848172447,
+            "width": 3.1627197265624996,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "11.50",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 27.085285848172447,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "346",
+          "bbox_percent": {
+            "x": 88.33187866210938,
+            "y": 27.085285848172447,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC14-03",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 31.6776007497657,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Valve sleeve",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 31.6776007497657,
+            "width": 9.213623046875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "65.18",
+          "bbox_percent": {
+            "x": 49.716766357421875,
+            "y": 31.6776007497657,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "72.41",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 31.6776007497657,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "391",
+          "bbox_percent": {
+            "x": 88.33187866210938,
+            "y": 31.6776007497657,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC14-04",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 36.26991565135895,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Sensor cover",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 36.26991565135895,
+            "width": 9.5738525390625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "72.64",
+          "bbox_percent": {
+            "x": 49.716766357421875,
+            "y": 36.26991565135895,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "77.48",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 36.26991565135895,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "223",
+          "bbox_percent": {
+            "x": 88.33187866210938,
+            "y": 36.26991565135895,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC14-05",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 40.8622305529522,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Coupling insert",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 40.8622305529522,
+            "width": 10.83941650390625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "19.23",
+          "bbox_percent": {
+            "x": 49.716766357421875,
+            "y": 40.8622305529522,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "23.32",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 40.8622305529522,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "398",
+          "bbox_percent": {
+            "x": 88.33187866210938,
+            "y": 40.8622305529522,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC14-06",
+          "bbox_percent": {
+            "x": 6.418243408203125,
+            "y": 45.45454545454545,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Retaining plate",
+          "bbox_percent": {
+            "x": 15.625,
+            "y": 45.45454545454545,
+            "width": 10.84100341796875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "68.84",
+          "bbox_percent": {
+            "x": 49.716766357421875,
+            "y": 45.45454545454545,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "71.33",
+          "bbox_percent": {
+            "x": 62.21676635742187,
+            "y": 45.45454545454545,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "22",
+          "bbox_percent": {
+            "x": 88.78375244140625,
+            "y": 45.45454545454545,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        }
+      }
+    ],
+    "totals": {
+      "total_net_weight": {
+        "text": "275.27",
+        "bbox_percent": {
+          "x": 49.264892578125,
+          "y": 49.2970946579194,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_gross_weight": {
+        "text": "297.19",
+        "bbox_percent": {
+          "x": 61.764892578125,
+          "y": 49.2970946579194,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "item_boxes_count_total": {
+        "text": "8.0",
+        "bbox_percent": {
+          "x": 75.93301391601562,
+          "y": 49.2970946579194,
+          "width": 2.25897216796875,
+          "height": 1.143410994611059
+        }
+      },
+      "total_quantity": {
+        "text": "1390.0",
+        "bbox_percent": {
+          "x": 87.202392578125,
+          "y": 49.2970946579194,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      }
+    },
+    "sender": {
+      "text": "Nacre Instruments Components",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 11.715089034676664,
+        "width": 26.4697265625,
+        "height": 1.3193203783973757
+      }
+    },
+    "consignee": {
+      "text": "Demo Import Services 114",
+      "bbox_percent": {
+        "x": 52.625,
+        "y": 11.715089034676664,
+        "width": 22.196044921875,
+        "height": 1.3193203783973757
+      }
+    }
+  },
+  "document_fields": {
+    "invoice_number": "DEMO-PL-4614",
+    "document_date": "2026-11-17"
+  },
+  "group_annotations": [
+    {
+      "rows_1based": [
+        1,
+        2,
+        3
+      ],
+      "item_boxes_count": {
+        "value": 6,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "6",
+        "bbox_percent": {
+          "x": 76.57586669921875,
+          "y": 27.13214620431115,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    },
+    {
+      "rows_1based": [
+        4,
+        5,
+        6
+      ],
+      "item_boxes_count": {
+        "value": 2,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "2",
+        "bbox_percent": {
+          "x": 76.57586669921875,
+          "y": 40.909090909090914,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    }
+  ]
+}

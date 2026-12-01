@@ -1,0 +1,524 @@
+{
+  "document_id": "shared_cartons_04",
+  "image": "shared_cartons_04.png",
+  "expected_output": {
+    "sender": "Dune Relay Components",
+    "consignee": "Demo Import Services 104",
+    "items": [
+      {
+        "item_article": "SC04-01",
+        "item_description": "Terminal block",
+        "item_quantity": {
+          "value": 355,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 73.21,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 81.33,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC04-02",
+        "item_description": "Thrust washer",
+        "item_quantity": {
+          "value": 48,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 12.3,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 14.84,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC04-03",
+        "item_description": "Limit switch",
+        "item_quantity": {
+          "value": 27,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 50.95,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 57.31,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 10,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC04-04",
+        "item_description": "Mounting bracket",
+        "item_quantity": {
+          "value": 57,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 36.78,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 45.68,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC04-05",
+        "item_description": "Cable gland",
+        "item_quantity": {
+          "value": 300,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 55.44,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 63.35,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC04-06",
+        "item_description": "Valve sleeve",
+        "item_quantity": {
+          "value": 122,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 44.83,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 46.08,
+          "unit": "kg"
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 909.0,
+        "unit": "pcs"
+      },
+      "item_boxes_count_total": {
+        "value": 17.0,
+        "unit": "box"
+      },
+      "total_net_weight": {
+        "value": 273.51,
+        "unit": "kg"
+      },
+      "total_gross_weight": {
+        "value": 308.59,
+        "unit": "kg"
+      }
+    }
+  },
+  "evidence": {
+    "items": [
+      {
+        "item_article": {
+          "text": "SC04-01",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 26.804123711340207,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Terminal block",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 26.804123711340207,
+            "width": 10.565673828125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "355",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 26.804123711340207,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "73.21",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 26.804123711340207,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "81.33",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 26.804123711340207,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC04-02",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 31.021555763823805,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Thrust washer",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 31.021555763823805,
+            "width": 10.29510498046875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "48",
+          "bbox_percent": {
+            "x": 52.34625244140625,
+            "y": 31.021555763823805,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "12.30",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 31.021555763823805,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "14.84",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 31.021555763823805,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC04-03",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 35.23898781630741,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Limit switch",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 35.23898781630741,
+            "width": 8.39715576171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "27",
+          "bbox_percent": {
+            "x": 52.34625244140625,
+            "y": 35.23898781630741,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "10",
+          "bbox_percent": {
+            "x": 65.22125244140625,
+            "y": 35.23898781630741,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "50.95",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 35.23898781630741,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "57.31",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 35.23898781630741,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC04-04",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 39.456419868791,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Mounting bracket",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 39.456419868791,
+            "width": 12.4652099609375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "57",
+          "bbox_percent": {
+            "x": 52.34625244140625,
+            "y": 39.456419868791,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "36.78",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 39.456419868791,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "45.68",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 39.456419868791,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC04-05",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 43.673851921274604,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Cable gland",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 43.673851921274604,
+            "width": 8.67327880859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "300",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 43.673851921274604,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "55.44",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 43.673851921274604,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "63.35",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 43.673851921274604,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC04-06",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 47.891283973758206,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Valve sleeve",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 47.891283973758206,
+            "width": 9.213623046875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "122",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 47.891283973758206,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "44.83",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 47.891283973758206,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "46.08",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 47.891283973758206,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "text": "909.0",
+        "bbox_percent": {
+          "x": 51.216766357421875,
+          "y": 51.546391752577314,
+          "width": 4.06646728515625,
+          "height": 1.143410994611059
+        }
+      },
+      "item_boxes_count_total": {
+        "text": "17.0",
+        "bbox_percent": {
+          "x": 64.54364013671875,
+          "y": 51.546391752577314,
+          "width": 3.1627197265624996,
+          "height": 1.143410994611059
+        }
+      },
+      "total_net_weight": {
+        "text": "273.51",
+        "bbox_percent": {
+          "x": 76.014892578125,
+          "y": 51.546391752577314,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_gross_weight": {
+        "text": "308.59",
+        "bbox_percent": {
+          "x": 87.514892578125,
+          "y": 51.546391752577314,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      }
+    },
+    "sender": {
+      "text": "Dune Relay Components",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 13.402061855670103,
+        "width": 22.345703125,
+        "height": 1.4072750702905341
+      }
+    },
+    "consignee": {
+      "text": "Demo Import Services 104",
+      "bbox_percent": {
+        "x": 52.5,
+        "y": 13.402061855670103,
+        "width": 23.67578125,
+        "height": 1.4072750702905341
+      }
+    }
+  },
+  "document_fields": {
+    "invoice_number": "DEMO-PL-4604",
+    "document_date": "2026-11-07"
+  },
+  "group_annotations": [
+    {
+      "rows_1based": [
+        1,
+        2
+      ],
+      "item_boxes_count": {
+        "value": 3,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "3",
+        "bbox_percent": {
+          "x": 65.63836669921875,
+          "y": 28.959700093720713,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    },
+    {
+      "rows_1based": [
+        4,
+        5,
+        6
+      ],
+      "item_boxes_count": {
+        "value": 4,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "4",
+        "bbox_percent": {
+          "x": 65.63836669921875,
+          "y": 43.72071227741331,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1759 @@
+{
+  "/batch_id": "tpl06_002",
+  "documents": [
+    {
+      "document_id": "tpl06_002.png",
+      "document_type": "packing_list",
+      "pages": [
+        1
+      ],
+      "sender": {
+        "name": {
+          "value": "Boreal Industrial Trading Ltd.",
+          "unit": null,
+          "raw_text": "Boreal Industrial Trading Ltd.",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 75.4624,
+                "y": 3.6011,
+                "width": 17.6942,
+                "height": 0.9972
+              }
+            }
+          ]
+        },
+        "country": {
+          "value": "China",
+          "unit": null,
+          "raw_text": "China",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 75.524,
+                "y": 5.9834,
+                "width": 19.9753,
+                "height": 1.0526
+              }
+            }
+          ]
+        },
+        "address": {
+          "value": "22 Meridian Road, Ningbo, China",
+          "unit": null,
+          "raw_text": "22 Meridian Road, Ningbo, China",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 75.524,
+                "y": 5.9834,
+                "width": 19.9753,
+                "height": 1.0526
+              }
+            }
+          ]
+        }
+      },
+      "consignee": {
+        "name": {
+          "value": "Boreal Technical Supply LLC",
+          "unit": null,
+          "raw_text": "Boreal Technical Supply LLC",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 9.2478,
+                "y": 33.0748,
+                "width": 28.9149,
+                "height": 1.2742
+              }
+            }
+          ]
+        },
+        "country": {
+          "value": "Kazakhstan",
+          "unit": null,
+          "raw_text": "Kazakhstan",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 19.3588,
+                "y": 35.5125,
+                "width": 25.524,
+                "height": 1.108
+              }
+            }
+          ]
+        },
+        "address": {
+          "value": "42 Harbor Avenue, Almaty, Kazakhstan",
+          "unit": null,
+          "raw_text": "42 Harbor Avenue, Almaty, Kazakhstan",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 19.3588,
+                "y": 35.5125,
+                "width": 25.524,
+                "height": 1.108
+              }
+            }
+          ]
+        }
+      },
+      "document_date": {
+        "value": "2026-10-12",
+        "unit": null,
+        "raw_text": "2026-10-12",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 66.4612,
+              "y": 27.5346,
+              "width": 11.8372,
+              "height": 0.9418
+            }
+          }
+        ]
+      },
+      "invoice_number": {
+        "value": "SYN-06002-INV",
+        "unit": null,
+        "raw_text": "SYN-06002-INV",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 66.8311,
+              "y": 23.2133,
+              "width": 14.6116,
+              "height": 0.8864
+            }
+          }
+        ]
+      },
+      "origin_location": {
+        "value": "China",
+        "unit": null,
+        "raw_text": "China",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 66.4612,
+              "y": 29.8061,
+              "width": 14.9815,
+              "height": 0.9418
+            }
+          }
+        ]
+      },
+      "items": [
+        {
+          "item_article": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_description": {
+            "value": "RFID identification tags 13.56 MHz",
+            "unit": null,
+            "raw_text": "RFID identification tags 13.56 MHz",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 10.5425,
+                  "y": 51.1357,
+                  "width": 21.1467,
+                  "height": 1.2742
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 9700.0,
+            "unit": "pcs",
+            "raw_text": "9700.000",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 34.8335,
+                  "y": 52.41,
+                  "width": 6.2885,
+                  "height": 0.8864
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": 12.0,
+            "unit": "box",
+            "raw_text": "12.000",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 45.3761,
+                  "y": 52.5208,
+                  "width": 4.5623,
+                  "height": 0.8864
+                }
+              }
+            ]
+          },
+          "gross_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "net_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_description": {
+            "value": "RFID identification tags 125 kHz",
+            "unit": null,
+            "raw_text": "RFID identification tags 125 kHz",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 11.344,
+                  "y": 55.3463,
+                  "width": 19.5438,
+                  "height": 1.0526
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 6200.0,
+            "unit": "pcs",
+            "raw_text": "6200.000",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 34.9568,
+                  "y": 56.3435,
+                  "width": 5.7953,
+                  "height": 0.831
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": 12.0,
+            "unit": "box",
+            "raw_text": "12.000",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 45.3144,
+                  "y": 56.5097,
+                  "width": 4.3157,
+                  "height": 0.7756
+                }
+              }
+            ]
+          },
+          "gross_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "net_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_description": {
+            "value": "Desktop RFID reader USB",
+            "unit": null,
+            "raw_text": "Desktop RFID reader USB",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 12.8237,
+                  "y": 59.3906,
+                  "width": 16.0912,
+                  "height": 0.831
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 68.0,
+            "unit": "pcs",
+            "raw_text": "68.000",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 35.5117,
+                  "y": 60.277,
+                  "width": 4.5006,
+                  "height": 0.8864
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "gross_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "net_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_description": {
+            "value": "Handheld RFID reader Bluetooth",
+            "unit": null,
+            "raw_text": "Handheld RFID reader Bluetooth",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 10.9741,
+                  "y": 63.2133,
+                  "width": 19.6671,
+                  "height": 1.108
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 12.0,
+            "unit": "pcs",
+            "raw_text": "12.000",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 35.5734,
+                  "y": 64.2105,
+                  "width": 4.439,
+                  "height": 0.831
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "gross_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "net_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_description": {
+            "value": "Tag mounting bracket",
+            "unit": null,
+            "raw_text": "Tag mounting bracket",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 14.18,
+                  "y": 67.313,
+                  "width": 13.3169,
+                  "height": 0.7756
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 52.0,
+            "unit": "pcs",
+            "raw_text": "52.000",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 35.5117,
+                  "y": 68.144,
+                  "width": 4.439,
+                  "height": 0.8864
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "gross_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "net_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_description": {
+            "value": "Bracket fastening pin",
+            "unit": null,
+            "raw_text": "Bracket fastening pin",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 14.2417,
+                  "y": 71.1911,
+                  "width": 12.947,
+                  "height": 0.9418
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 68.0,
+            "unit": "pcs",
+            "raw_text": "68.000",
+            "source_type": "document",
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_id": "tpl06_002.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 35.3884,
+                  "y": 72.1884,
+                  "width": 4.5623,
+                  "height": 0.831
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "gross_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "net_weight": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        }
+      ],
+      "group_annotations": [
+        {
+          "rows_1based": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "item_boxes_count": {
+            "value": 2.0,
+            "unit": "box"
+          }
+        },
+        {
+          "rows_1based": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "item_boxes_count": {
+            "value": 1.0,
+            "unit": "pallet"
+          }
+        }
+      ],
+      "totals": {
+        "total_quantity": {
+          "value": 16100.0,
+          "unit": "pcs",
+          "raw_text": "16100.000",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 34.0937,
+                "y": 76.3435,
+                "width": 6.7818,
+                "height": 0.8864
+              }
+            }
+          ]
+        },
+        "total_packages": {
+          "value": 26.0,
+          "unit": "box",
+          "raw_text": "26.000",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 44.9445,
+                "y": 76.5097,
+                "width": 4.3157,
+                "height": 0.831
+              }
+            }
+          ]
+        },
+        "total_gross_weight": {
+          "value": 177.513,
+          "unit": "kg",
+          "raw_text": "177.513",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 78.7916,
+                "y": 76.8421,
+                "width": 5.5487,
+                "height": 0.831
+              }
+            }
+          ]
+        },
+        "total_net_weight": {
+          "value": 138.792,
+          "unit": "kg",
+          "raw_text": "138.792",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 67.5709,
+                "y": 76.7313,
+                "width": 5.5487,
+                "height": 0.831
+              }
+            }
+          ]
+        },
+        "total_volume_cbm": {
+          "value": 2.29,
+          "unit": "m3",
+          "raw_text": "2.290",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 60.2959,
+                "y": 76.5651,
+                "width": 4.1924,
+                "height": 0.9418
+              }
+            }
+          ]
+        },
+        "total_customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      }
+    }
+  ],
+  "declaration_draft": {
+    "sender": {
+      "name": {
+        "value": "Boreal Industrial Trading Ltd.",
+        "unit": null,
+        "raw_text": "Boreal Industrial Trading Ltd.",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 75.4624,
+              "y": 3.6011,
+              "width": 17.6942,
+              "height": 0.9972
+            }
+          }
+        ]
+      },
+      "country": {
+        "value": "China",
+        "unit": null,
+        "raw_text": "China",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 75.524,
+              "y": 5.9834,
+              "width": 19.9753,
+              "height": 1.0526
+            }
+          }
+        ]
+      },
+      "address": {
+        "value": "22 Meridian Road, Ningbo, China",
+        "unit": null,
+        "raw_text": "22 Meridian Road, Ningbo, China",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 75.524,
+              "y": 5.9834,
+              "width": 19.9753,
+              "height": 1.0526
+            }
+          }
+        ]
+      }
+    },
+    "consignee": {
+      "name": {
+        "value": "Boreal Technical Supply LLC",
+        "unit": null,
+        "raw_text": "Boreal Technical Supply LLC",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 9.2478,
+              "y": 33.0748,
+              "width": 28.9149,
+              "height": 1.2742
+            }
+          }
+        ]
+      },
+      "country": {
+        "value": "Kazakhstan",
+        "unit": null,
+        "raw_text": "Kazakhstan",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 19.3588,
+              "y": 35.5125,
+              "width": 25.524,
+              "height": 1.108
+            }
+          }
+        ]
+      },
+      "address": {
+        "value": "42 Harbor Avenue, Almaty, Kazakhstan",
+        "unit": null,
+        "raw_text": "42 Harbor Avenue, Almaty, Kazakhstan",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 19.3588,
+              "y": 35.5125,
+              "width": 25.524,
+              "height": 1.108
+            }
+          }
+        ]
+      }
+    },
+    "items": [
+      {
+        "item_article": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_description": {
+          "value": "RFID identification tags 13.56 MHz",
+          "unit": null,
+          "raw_text": "RFID identification tags 13.56 MHz",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 10.5425,
+                "y": 51.1357,
+                "width": 21.1467,
+                "height": 1.2742
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 9700.0,
+          "unit": "pcs",
+          "raw_text": "9700.000",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 34.8335,
+                "y": 52.41,
+                "width": 6.2885,
+                "height": 0.8864
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": 12.0,
+          "unit": "box",
+          "raw_text": "12.000",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 45.3761,
+                "y": 52.5208,
+                "width": 4.5623,
+                "height": 0.8864
+              }
+            }
+          ]
+        },
+        "gross_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "net_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_description": {
+          "value": "RFID identification tags 125 kHz",
+          "unit": null,
+          "raw_text": "RFID identification tags 125 kHz",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 11.344,
+                "y": 55.3463,
+                "width": 19.5438,
+                "height": 1.0526
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 6200.0,
+          "unit": "pcs",
+          "raw_text": "6200.000",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 34.9568,
+                "y": 56.3435,
+                "width": 5.7953,
+                "height": 0.831
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": 12.0,
+          "unit": "box",
+          "raw_text": "12.000",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 45.3144,
+                "y": 56.5097,
+                "width": 4.3157,
+                "height": 0.7756
+              }
+            }
+          ]
+        },
+        "gross_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "net_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_description": {
+          "value": "Desktop RFID reader USB",
+          "unit": null,
+          "raw_text": "Desktop RFID reader USB",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 12.8237,
+                "y": 59.3906,
+                "width": 16.0912,
+                "height": 0.831
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 68.0,
+          "unit": "pcs",
+          "raw_text": "68.000",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 35.5117,
+                "y": 60.277,
+                "width": 4.5006,
+                "height": 0.8864
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "gross_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "net_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_description": {
+          "value": "Handheld RFID reader Bluetooth",
+          "unit": null,
+          "raw_text": "Handheld RFID reader Bluetooth",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 10.9741,
+                "y": 63.2133,
+                "width": 19.6671,
+                "height": 1.108
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 12.0,
+          "unit": "pcs",
+          "raw_text": "12.000",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 35.5734,
+                "y": 64.2105,
+                "width": 4.439,
+                "height": 0.831
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "gross_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "net_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_description": {
+          "value": "Tag mounting bracket",
+          "unit": null,
+          "raw_text": "Tag mounting bracket",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 14.18,
+                "y": 67.313,
+                "width": 13.3169,
+                "height": 0.7756
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 52.0,
+          "unit": "pcs",
+          "raw_text": "52.000",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 35.5117,
+                "y": 68.144,
+                "width": 4.439,
+                "height": 0.8864
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "gross_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "net_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_description": {
+          "value": "Bracket fastening pin",
+          "unit": null,
+          "raw_text": "Bracket fastening pin",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 14.2417,
+                "y": 71.1911,
+                "width": 12.947,
+                "height": 0.9418
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 68.0,
+          "unit": "pcs",
+          "raw_text": "68.000",
+          "source_type": "document",
+          "confidence": 0.99,
+          "evidence": [
+            {
+              "document_id": "tpl06_002.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 35.3884,
+                "y": 72.1884,
+                "width": 4.5623,
+                "height": 0.831
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "gross_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "net_weight": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 16100.0,
+        "unit": "pcs",
+        "raw_text": "16100.000",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 34.0937,
+              "y": 76.3435,
+              "width": 6.7818,
+              "height": 0.8864
+            }
+          }
+        ]
+      },
+      "total_packages": {
+        "value": 26.0,
+        "unit": "box",
+        "raw_text": "26.000",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 44.9445,
+              "y": 76.5097,
+              "width": 4.3157,
+              "height": 0.831
+            }
+          }
+        ]
+      },
+      "total_gross_weight": {
+        "value": 177.513,
+        "unit": "kg",
+        "raw_text": "177.513",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 78.7916,
+              "y": 76.8421,
+              "width": 5.5487,
+              "height": 0.831
+            }
+          }
+        ]
+      },
+      "total_net_weight": {
+        "value": 138.792,
+        "unit": "kg",
+        "raw_text": "138.792",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 67.5709,
+              "y": 76.7313,
+              "width": 5.5487,
+              "height": 0.831
+            }
+          }
+        ]
+      },
+      "total_volume_cbm": {
+        "value": 2.29,
+        "unit": "m3",
+        "raw_text": "2.290",
+        "source_type": "document",
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "document_id": "tpl06_002.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 60.2959,
+              "y": 76.5651,
+              "width": 4.1924,
+              "height": 0.9418
+            }
+          }
+        ]
+      },
+      "total_customs_value": {
+        "value": null,
+        "unit": null,
+        "raw_text": null,
+        "source_type": "document",
+        "confidence": 0.0,
+        "evidence": []
+      }
+    }
+  },
+  "validation": {
+    "quantity_sum_matches_total": true,
+    "gross_weight_is_not_less_than_net_weight": true,
+    "documents_belong_to_same_shipment": true
+  },
+  "conflicts": [],
+  "missing_fields": [
+    "customs_value",
+    "currency",
+    "item_article",
+    "item_units_per_box",
+    "item_gross_weight",
+    "item_net_weight"
+  ]
+}

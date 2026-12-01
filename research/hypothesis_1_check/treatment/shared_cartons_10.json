@@ -1,0 +1,2644 @@
+{
+  "/batch_id": "batch-2026-11-13-001",
+  "documents": [
+    {
+      "document_id": "shared_cartons_10.png",
+      "document_type": "packing_list",
+      "pages": [
+        1
+      ],
+      "sender": {
+        "name": {
+          "value": "Juniper Foundry Components",
+          "unit": null,
+          "raw_text": "Juniper Foundry Components",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 3.875,
+                "y": 17.9007,
+                "width": 27.125,
+                "height": 0.8435
+              }
+            }
+          ]
+        },
+        "country": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "address": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      "consignee": {
+        "name": {
+          "value": "Demo Import Services 110",
+          "unit": null,
+          "raw_text": "Demo Import Services 110",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 3.875,
+                "y": 23.5708,
+                "width": 24.875,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "country": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "address": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      "document_date": {
+        "value": "2026-11-13",
+        "unit": null,
+        "raw_text": "2026-11-13",
+        "source_type": "document",
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "document_id": "shared_cartons_10.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 38.125,
+              "y": 10.4967,
+              "width": 23.75,
+              "height": 0.8435
+            }
+          }
+        ]
+      },
+      "invoice_number": {
+        "value": "DEMO-PL-4610",
+        "unit": null,
+        "raw_text": "DEMO-PL-4610",
+        "source_type": "document",
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "document_id": "shared_cartons_10.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 38.125,
+              "y": 10.4967,
+              "width": 23.75,
+              "height": 0.8435
+            }
+          }
+        ]
+      },
+      "origin_location": {
+        "value": null,
+        "unit": null,
+        "raw_text": null,
+        "source_type": "document",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "items": [
+        {
+          "item_article": {
+            "value": "SC10-01",
+            "unit": null,
+            "raw_text": "SC10-01",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 19.8125,
+                  "y": 34.9578,
+                  "width": 7.0625,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "item_description": {
+            "value": "Шайба упорная",
+            "unit": null,
+            "raw_text": "Шайба упорная",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 30.1875,
+                  "y": 35.0984,
+                  "width": 12.0625,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 159,
+            "unit": "pcs",
+            "raw_text": "159",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 63.1875,
+                  "y": 34.9578,
+                  "width": 3.25,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": 15,
+            "unit": "box",
+            "raw_text": "15",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 9.5,
+                  "y": 34.911,
+                  "width": 2.375,
+                  "height": 0.8435
+                }
+              }
+            ]
+          },
+          "gross_weight": {
+            "value": 25.46,
+            "unit": "kg",
+            "raw_text": "25,46",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 74.9375,
+                  "y": 35.0047,
+                  "width": 4.8125,
+                  "height": 0.7029
+                }
+              }
+            ]
+          },
+          "net_weight": {
+            "value": 23.45,
+            "unit": "kg",
+            "raw_text": "23,45",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 87.25,
+                  "y": 35.0047,
+                  "width": 4.9375,
+                  "height": 0.7029
+                }
+              }
+            ]
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": "SC10-02",
+            "unit": null,
+            "raw_text": "SC10-02",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 19.875,
+                  "y": 38.6598,
+                  "width": 7.1875,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "item_description": {
+            "value": "Кабельный ввод",
+            "unit": null,
+            "raw_text": "Кабельный ввод",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 30.0,
+                  "y": 38.8004,
+                  "width": 13.125,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 54,
+            "unit": "pcs",
+            "raw_text": "54",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 63.8125,
+                  "y": 38.7067,
+                  "width": 2.3125,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": 11,
+            "unit": "box",
+            "raw_text": "11",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 9.5625,
+                  "y": 38.7067,
+                  "width": 2.125,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "gross_weight": {
+            "value": 53.33,
+            "unit": "kg",
+            "raw_text": "53,33",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 75.0,
+                  "y": 38.7535,
+                  "width": 4.625,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "net_weight": {
+            "value": 48.6,
+            "unit": "kg",
+            "raw_text": "48,60",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 87.25,
+                  "y": 38.6598,
+                  "width": 5.0,
+                  "height": 0.9372
+                }
+              }
+            ]
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": "SC10-03",
+            "unit": null,
+            "raw_text": "SC10-03",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 19.8125,
+                  "y": 42.4086,
+                  "width": 7.125,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "item_description": {
+            "value": "Кронштейн крепёжный",
+            "unit": null,
+            "raw_text": "Кронштейн крепёжный",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 30.125,
+                  "y": 42.6429,
+                  "width": 17.6875,
+                  "height": 0.656
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 286,
+            "unit": "pcs",
+            "raw_text": "286",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 63.1875,
+                  "y": 42.4555,
+                  "width": 3.375,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": 11,
+            "unit": "box",
+            "raw_text": "11",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 9.5,
+                  "y": 42.4555,
+                  "width": 2.125,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "gross_weight": {
+            "value": 40.47,
+            "unit": "kg",
+            "raw_text": "40,47",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 74.875,
+                  "y": 42.5023,
+                  "width": 4.75,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "net_weight": {
+            "value": 37.2,
+            "unit": "kg",
+            "raw_text": "37,20",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 87.25,
+                  "y": 42.5023,
+                  "width": 4.875,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": "SC10-04",
+            "unit": null,
+            "raw_text": "SC10-04",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 19.8125,
+                  "y": 46.1575,
+                  "width": 7.125,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "item_description": {
+            "value": "Вставка муфты",
+            "unit": null,
+            "raw_text": "Вставка муфты",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 30.0625,
+                  "y": 46.3449,
+                  "width": 12.3125,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 418,
+            "unit": "pcs",
+            "raw_text": "418",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 63.1875,
+                  "y": 46.2043,
+                  "width": 3.1875,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": 4,
+            "unit": "box",
+            "raw_text": "4",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 9.875,
+                  "y": 46.2512,
+                  "width": 1.5625,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "gross_weight": {
+            "value": 79.52,
+            "unit": "kg",
+            "raw_text": "79,52",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 74.9375,
+                  "y": 46.2512,
+                  "width": 4.75,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "net_weight": {
+            "value": 75.84,
+            "unit": "kg",
+            "raw_text": "75,84",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 87.4375,
+                  "y": 46.2512,
+                  "width": 4.6875,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": "SC10-05",
+            "unit": null,
+            "raw_text": "SC10-05",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 19.875,
+                  "y": 49.9531,
+                  "width": 7.3125,
+                  "height": 0.9372
+                }
+              }
+            ]
+          },
+          "item_description": {
+            "value": "Кольцо проставочное",
+            "unit": null,
+            "raw_text": "Кольцо проставочное",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 29.75,
+                  "y": 49.9531,
+                  "width": 17.3125,
+                  "height": 0.9372
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 413,
+            "unit": "pcs",
+            "raw_text": "413",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 63.25,
+                  "y": 49.9531,
+                  "width": 3.3125,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": 11,
+            "unit": "box",
+            "raw_text": "11",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 9.5,
+                  "y": 49.9531,
+                  "width": 2.125,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "gross_weight": {
+            "value": 75.68,
+            "unit": "kg",
+            "raw_text": "75,68",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 75.0,
+                  "y": 50.0,
+                  "width": 4.75,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "net_weight": {
+            "value": 73.02,
+            "unit": "kg",
+            "raw_text": "73,02",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 87.3125,
+                  "y": 50.0,
+                  "width": 4.75,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": "SC10-06",
+            "unit": null,
+            "raw_text": "SC10-06",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 19.875,
+                  "y": 53.6551,
+                  "width": 7.3125,
+                  "height": 0.8435
+                }
+              }
+            ]
+          },
+          "item_description": {
+            "value": "Клеммная колодка",
+            "unit": null,
+            "raw_text": "Клеммная колодка",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 30.0,
+                  "y": 53.8894,
+                  "width": 14.8125,
+                  "height": 0.7029
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 320,
+            "unit": "pcs",
+            "raw_text": "320",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 63.1875,
+                  "y": 53.702,
+                  "width": 3.375,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": 6,
+            "unit": "box",
+            "raw_text": "6",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 9.875,
+                  "y": 53.7957,
+                  "width": 1.5625,
+                  "height": 0.656
+                }
+              }
+            ]
+          },
+          "gross_weight": {
+            "value": 46.1,
+            "unit": "kg",
+            "raw_text": "46,10",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 74.875,
+                  "y": 53.7488,
+                  "width": 4.625,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "net_weight": {
+            "value": 39.21,
+            "unit": "kg",
+            "raw_text": "39,21",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 87.25,
+                  "y": 53.7488,
+                  "width": 4.75,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": "SC10-07",
+            "unit": null,
+            "raw_text": "SC10-07",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 19.8125,
+                  "y": 57.4508,
+                  "width": 7.25,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "item_description": {
+            "value": "Крышка датчика",
+            "unit": null,
+            "raw_text": "Крышка датчика",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 30.0625,
+                  "y": 57.5914,
+                  "width": 13.0,
+                  "height": 0.7029
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 56,
+            "unit": "pcs",
+            "raw_text": "56",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 63.75,
+                  "y": 57.4508,
+                  "width": 2.4375,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "gross_weight": {
+            "value": 59.77,
+            "unit": "kg",
+            "raw_text": "59,77",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 74.875,
+                  "y": 57.4977,
+                  "width": 4.75,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "net_weight": {
+            "value": 50.7,
+            "unit": "kg",
+            "raw_text": "50,70",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 87.1875,
+                  "y": 57.4977,
+                  "width": 4.8125,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        },
+        {
+          "item_article": {
+            "value": "SC10-08",
+            "unit": null,
+            "raw_text": "SC10-08",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 19.875,
+                  "y": 61.1528,
+                  "width": 7.0625,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "item_description": {
+            "value": "Выключатель концевой",
+            "unit": null,
+            "raw_text": "Выключатель концевой",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 30.125,
+                  "y": 61.3871,
+                  "width": 18.375,
+                  "height": 0.656
+                }
+              }
+            ]
+          },
+          "item_quantity": {
+            "value": 308,
+            "unit": "pcs",
+            "raw_text": "308",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 63.1875,
+                  "y": 61.1996,
+                  "width": 3.375,
+                  "height": 0.7498
+                }
+              }
+            ]
+          },
+          "item_units_per_box": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "item_boxes_count": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "gross_weight": {
+            "value": 47.52,
+            "unit": "kg",
+            "raw_text": "47,52",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 75.0,
+                  "y": 61.2465,
+                  "width": 4.625,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "net_weight": {
+            "value": 42.45,
+            "unit": "kg",
+            "raw_text": "42,45",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 87.375,
+                  "y": 61.2465,
+                  "width": 4.75,
+                  "height": 0.7966
+                }
+              }
+            ]
+          },
+          "customs_value": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          },
+          "currency": {
+            "value": null,
+            "unit": null,
+            "raw_text": null,
+            "source_type": "document",
+            "confidence": 0.0,
+            "evidence": []
+          }
+        }
+      ],
+      "group_annotations": [
+        {
+          "rows_1based": [
+            7,
+            8
+          ],
+          "item_boxes_count": {
+            "value": 8,
+            "unit": "box",
+            "raw_text": "8",
+            "source_type": "document",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_id": "shared_cartons_10.png",
+                "page": 1,
+                "bbox_percent": {
+                  "x": 4.0,
+                  "y": 56.1856,
+                  "width": 12.875,
+                  "height": 7.5445
+                }
+              }
+            ]
+          }
+        },
+        "totals.total_quantity",
+        "totals.total_packages",
+        "totals.total_gross_weight",
+        "totals.total_net_weight",
+        "totals.total_volume_cbm",
+        "totals.total_customs_value"
+      ],
+      "totals": {
+        "total_quantity": {
+          "value": 2014,
+          "unit": "pcs",
+          "raw_text": "2014.0",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 61.9375,
+                "y": 64.6204,
+                "width": 5.6875,
+                "height": 0.8435
+              }
+            }
+          ]
+        },
+        "total_packages": {
+          "value": 66,
+          "unit": "box",
+          "raw_text": "66.0",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 8.8125,
+                "y": 64.6204,
+                "width": 3.625,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "total_gross_weight": {
+          "value": 427.85,
+          "unit": "kg",
+          "raw_text": "427,85",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 74.5,
+                "y": 64.6204,
+                "width": 5.6875,
+                "height": 0.9372
+              }
+            }
+          ]
+        },
+        "total_net_weight": {
+          "value": 390.47,
+          "unit": "kg",
+          "raw_text": "390,47",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 86.75,
+                "y": 64.6204,
+                "width": 5.75,
+                "height": 0.8435
+              }
+            }
+          ]
+        },
+        "total_volume_cbm": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "total_customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      }
+    }
+  ],
+  "declaration_draft": {
+    "sender": {
+      "name": {
+        "value": "Juniper Foundry Components",
+        "unit": null,
+        "raw_text": "Juniper Foundry Components",
+        "source_type": "document",
+        "confidence": 0.98,
+        "evidence": [
+          {
+            "document_id": "shared_cartons_10.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 3.875,
+              "y": 17.9007,
+              "width": 27.125,
+              "height": 0.8435
+            }
+          }
+        ]
+      },
+      "country": {
+        "value": null,
+        "unit": null,
+        "raw_text": null,
+        "source_type": "document",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "address": {
+        "value": null,
+        "unit": null,
+        "raw_text": null,
+        "source_type": "document",
+        "confidence": 0.0,
+        "evidence": []
+      }
+    },
+    "consignee": {
+      "name": {
+        "value": "Demo Import Services 110",
+        "unit": null,
+        "raw_text": "Demo Import Services 110",
+        "source_type": "document",
+        "confidence": 0.98,
+        "evidence": [
+          {
+            "document_id": "shared_cartons_10.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 3.875,
+              "y": 23.5708,
+              "width": 24.875,
+              "height": 0.7966
+            }
+          }
+        ]
+      },
+      "country": {
+        "value": null,
+        "unit": null,
+        "raw_text": null,
+        "source_type": "document",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "address": {
+        "value": null,
+        "unit": null,
+        "raw_text": null,
+        "source_type": "document",
+        "confidence": 0.0,
+        "evidence": []
+      }
+    },
+    "items": [
+      {
+        "item_article": {
+          "value": "SC10-01",
+          "unit": null,
+          "raw_text": "SC10-01",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 19.8125,
+                "y": 34.9578,
+                "width": 7.0625,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "item_description": {
+          "value": "Шайба упорная",
+          "unit": null,
+          "raw_text": "Шайба упорная",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 30.1875,
+                "y": 35.0984,
+                "width": 12.0625,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 159,
+          "unit": "pcs",
+          "raw_text": "159",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 63.1875,
+                "y": 34.9578,
+                "width": 3.25,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": 15,
+          "unit": "box",
+          "raw_text": "15",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 9.5,
+                "y": 34.911,
+                "width": 2.375,
+                "height": 0.8435
+              }
+            }
+          ]
+        },
+        "gross_weight": {
+          "value": 25.46,
+          "unit": "kg",
+          "raw_text": "25,46",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 74.9375,
+                "y": 35.0047,
+                "width": 4.8125,
+                "height": 0.7029
+              }
+            }
+          ]
+        },
+        "net_weight": {
+          "value": 23.45,
+          "unit": "kg",
+          "raw_text": "23,45",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 87.25,
+                "y": 35.0047,
+                "width": 4.9375,
+                "height": 0.7029
+              }
+            }
+          ]
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": "SC10-02",
+          "unit": null,
+          "raw_text": "SC10-02",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 19.875,
+                "y": 38.6598,
+                "width": 7.1875,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "item_description": {
+          "value": "Кабельный ввод",
+          "unit": null,
+          "raw_text": "Кабельный ввод",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 30.0,
+                "y": 38.8004,
+                "width": 13.125,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 54,
+          "unit": "pcs",
+          "raw_text": "54",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 63.8125,
+                "y": 38.7067,
+                "width": 2.3125,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": 11,
+          "unit": "box",
+          "raw_text": "11",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 9.5625,
+                "y": 38.7067,
+                "width": 2.125,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "gross_weight": {
+          "value": 53.33,
+          "unit": "kg",
+          "raw_text": "53,33",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 75.0,
+                "y": 38.7535,
+                "width": 4.625,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "net_weight": {
+          "value": 48.6,
+          "unit": "kg",
+          "raw_text": "48,60",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 87.25,
+                "y": 38.6598,
+                "width": 5.0,
+                "height": 0.9372
+              }
+            }
+          ]
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": "SC10-03",
+          "unit": null,
+          "raw_text": "SC10-03",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 19.8125,
+                "y": 42.4086,
+                "width": 7.125,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "item_description": {
+          "value": "Кронштейн крепёжный",
+          "unit": null,
+          "raw_text": "Кронштейн крепёжный",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 30.125,
+                "y": 42.6429,
+                "width": 17.6875,
+                "height": 0.656
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 286,
+          "unit": "pcs",
+          "raw_text": "286",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 63.1875,
+                "y": 42.4555,
+                "width": 3.375,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": 11,
+          "unit": "box",
+          "raw_text": "11",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 9.5,
+                "y": 42.4555,
+                "width": 2.125,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "gross_weight": {
+          "value": 40.47,
+          "unit": "kg",
+          "raw_text": "40,47",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 74.875,
+                "y": 42.5023,
+                "width": 4.75,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "net_weight": {
+          "value": 37.2,
+          "unit": "kg",
+          "raw_text": "37,20",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 87.25,
+                "y": 42.5023,
+                "width": 4.875,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": "SC10-04",
+          "unit": null,
+          "raw_text": "SC10-04",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 19.8125,
+                "y": 46.1575,
+                "width": 7.125,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "item_description": {
+          "value": "Вставка муфты",
+          "unit": null,
+          "raw_text": "Вставка муфты",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 30.0625,
+                "y": 46.3449,
+                "width": 12.3125,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 418,
+          "unit": "pcs",
+          "raw_text": "418",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 63.1875,
+                "y": 46.2043,
+                "width": 3.1875,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": 4,
+          "unit": "box",
+          "raw_text": "4",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 9.875,
+                "y": 46.2512,
+                "width": 1.5625,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "gross_weight": {
+          "value": 79.52,
+          "unit": "kg",
+          "raw_text": "79,52",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 74.9375,
+                "y": 46.2512,
+                "width": 4.75,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "net_weight": {
+          "value": 75.84,
+          "unit": "kg",
+          "raw_text": "75,84",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 87.4375,
+                "y": 46.2512,
+                "width": 4.6875,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": "SC10-05",
+          "unit": null,
+          "raw_text": "SC10-05",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 19.875,
+                "y": 49.9531,
+                "width": 7.3125,
+                "height": 0.9372
+              }
+            }
+          ]
+        },
+        "item_description": {
+          "value": "Кольцо проставочное",
+          "unit": null,
+          "raw_text": "Кольцо проставочное",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 29.75,
+                "y": 49.9531,
+                "width": 17.3125,
+                "height": 0.9372
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 413,
+          "unit": "pcs",
+          "raw_text": "413",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 63.25,
+                "y": 49.9531,
+                "width": 3.3125,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": 11,
+          "unit": "box",
+          "raw_text": "11",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 9.5,
+                "y": 49.9531,
+                "width": 2.125,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "gross_weight": {
+          "value": 75.68,
+          "unit": "kg",
+          "raw_text": "75,68",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 75.0,
+                "y": 50.0,
+                "width": 4.75,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "net_weight": {
+          "value": 73.02,
+          "unit": "kg",
+          "raw_text": "73,02",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 87.3125,
+                "y": 50.0,
+                "width": 4.75,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": "SC10-06",
+          "unit": null,
+          "raw_text": "SC10-06",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 19.875,
+                "y": 53.6551,
+                "width": 7.3125,
+                "height": 0.8435
+              }
+            }
+          ]
+        },
+        "item_description": {
+          "value": "Клеммная колодка",
+          "unit": null,
+          "raw_text": "Клеммная колодка",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 30.0,
+                "y": 53.8894,
+                "width": 14.8125,
+                "height": 0.7029
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 320,
+          "unit": "pcs",
+          "raw_text": "320",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 63.1875,
+                "y": 53.702,
+                "width": 3.375,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": 6,
+          "unit": "box",
+          "raw_text": "6",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 9.875,
+                "y": 53.7957,
+                "width": 1.5625,
+                "height": 0.656
+              }
+            }
+          ]
+        },
+        "gross_weight": {
+          "value": 46.1,
+          "unit": "kg",
+          "raw_text": "46,10",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 74.875,
+                "y": 53.7488,
+                "width": 4.625,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "net_weight": {
+          "value": 39.21,
+          "unit": "kg",
+          "raw_text": "39,21",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 87.25,
+                "y": 53.7488,
+                "width": 4.75,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": "SC10-07",
+          "unit": null,
+          "raw_text": "SC10-07",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 19.8125,
+                "y": 57.4508,
+                "width": 7.25,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "item_description": {
+          "value": "Крышка датчика",
+          "unit": null,
+          "raw_text": "Крышка датчика",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 30.0625,
+                "y": 57.5914,
+                "width": 13.0,
+                "height": 0.7029
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 56,
+          "unit": "pcs",
+          "raw_text": "56",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 63.75,
+                "y": 57.4508,
+                "width": 2.4375,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "gross_weight": {
+          "value": 59.77,
+          "unit": "kg",
+          "raw_text": "59,77",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 74.875,
+                "y": 57.4977,
+                "width": 4.75,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "net_weight": {
+          "value": 50.7,
+          "unit": "kg",
+          "raw_text": "50,70",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 87.1875,
+                "y": 57.4977,
+                "width": 4.8125,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      },
+      {
+        "item_article": {
+          "value": "SC10-08",
+          "unit": null,
+          "raw_text": "SC10-08",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 19.875,
+                "y": 61.1528,
+                "width": 7.0625,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "item_description": {
+          "value": "Выключатель концевой",
+          "unit": null,
+          "raw_text": "Выключатель концевой",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 30.125,
+                "y": 61.3871,
+                "width": 18.375,
+                "height": 0.656
+              }
+            }
+          ]
+        },
+        "item_quantity": {
+          "value": 308,
+          "unit": "pcs",
+          "raw_text": "308",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 63.1875,
+                "y": 61.1996,
+                "width": 3.375,
+                "height": 0.7498
+              }
+            }
+          ]
+        },
+        "item_units_per_box": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "item_boxes_count": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "gross_weight": {
+          "value": 47.52,
+          "unit": "kg",
+          "raw_text": "47,52",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 75.0,
+                "y": 61.2465,
+                "width": 4.625,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "net_weight": {
+          "value": 42.45,
+          "unit": "kg",
+          "raw_text": "42,45",
+          "source_type": "document",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "document_id": "shared_cartons_10.png",
+              "page": 1,
+              "bbox_percent": {
+                "x": 87.375,
+                "y": 61.2465,
+                "width": 4.75,
+                "height": 0.7966
+              }
+            }
+          ]
+        },
+        "customs_value": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        },
+        "currency": {
+          "value": null,
+          "unit": null,
+          "raw_text": null,
+          "source_type": "document",
+          "confidence": 0.0,
+          "evidence": []
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 2014,
+        "unit": "pcs",
+        "raw_text": "2014.0",
+        "source_type": "document",
+        "confidence": 0.98,
+        "evidence": [
+          {
+            "document_id": "shared_cartons_10.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 61.9375,
+              "y": 64.6204,
+              "width": 5.6875,
+              "height": 0.8435
+            }
+          }
+        ]
+      },
+      "total_packages": {
+        "value": 66,
+        "unit": "box",
+        "raw_text": "66.0",
+        "source_type": "document",
+        "confidence": 0.98,
+        "evidence": [
+          {
+            "document_id": "shared_cartons_10.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 8.8125,
+              "y": 64.6204,
+              "width": 3.625,
+              "height": 0.7966
+            }
+          }
+        ]
+      },
+      "total_gross_weight": {
+        "value": 427.85,
+        "unit": "kg",
+        "raw_text": "427,85",
+        "source_type": "document",
+        "confidence": 0.98,
+        "evidence": [
+          {
+            "document_id": "shared_cartons_10.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 74.5,
+              "y": 64.6204,
+              "width": 5.6875,
+              "height": 0.9372
+            }
+          }
+        ]
+      },
+      "total_net_weight": {
+        "value": 390.47,
+        "unit": "kg",
+        "raw_text": "390,47",
+        "source_type": "document",
+        "confidence": 0.98,
+        "evidence": [
+          {
+            "document_id": "shared_cartons_10.png",
+            "page": 1,
+            "bbox_percent": {
+              "x": 86.75,
+              "y": 64.6204,
+              "width": 5.75,
+              "height": 0.8435
+            }
+          }
+        ]
+      },
+      "total_volume_cbm": {
+        "value": null,
+        "unit": null,
+        "raw_text": null,
+        "source_type": "document",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "total_customs_value": {
+        "value": null,
+        "unit": null,
+        "raw_text": null,
+        "source_type": "document",
+        "confidence": 0.0,
+        "evidence": []
+      }
+    }
+  },
+  "validation": {
+    "quantity_sum_matches_total": true,
+    "gross_weight_is_not_less_than_net_weight": true,
+    "documents_belong_to_same_shipment": true
+  },
+  "conflicts": [],
+  "missing_fields": [
+    "sender.country",
+    "sender.address",
+    "consignee.country",
+    "consignee.address",
+    "origin_location",
+    "total_volume_cbm",
+    "total_customs_value"
+  ]
+}

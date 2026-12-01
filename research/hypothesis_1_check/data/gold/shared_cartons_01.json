@@ -1,0 +1,519 @@
+{
+  "document_id": "shared_cartons_01",
+  "image": "shared_cartons_01.png",
+  "expected_output": {
+    "sender": "Amber Loom Components",
+    "consignee": "Demo Import Services 101",
+    "items": [
+      {
+        "item_article": "SC01-01",
+        "item_description": "Cable gland",
+        "item_quantity": {
+          "value": 46,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 32.33,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 36.38,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 7,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC01-02",
+        "item_description": "Guide roller",
+        "item_quantity": {
+          "value": 134,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 48.37,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 53.92,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 8,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC01-03",
+        "item_description": "Sensor cover",
+        "item_quantity": {
+          "value": 291,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 20.74,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 24.74,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC01-04",
+        "item_description": "Coupling insert",
+        "item_quantity": {
+          "value": 357,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 77.87,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 81.9,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC01-05",
+        "item_description": "Thrust washer",
+        "item_quantity": {
+          "value": 335,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 55.94,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 56.62,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC01-06",
+        "item_description": "Spacer ring",
+        "item_quantity": {
+          "value": 200,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 22.04,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 23.66,
+          "unit": "kg"
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 1363.0,
+        "unit": "pcs"
+      },
+      "item_boxes_count_total": {
+        "value": 17.0,
+        "unit": "box"
+      },
+      "total_net_weight": {
+        "value": 257.29,
+        "unit": "kg"
+      },
+      "total_gross_weight": {
+        "value": 277.22,
+        "unit": "kg"
+      }
+    }
+  },
+  "evidence": {
+    "items": [
+      {
+        "item_article": {
+          "text": "SC01-01",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 26.804123711340207,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Cable gland",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 26.804123711340207,
+            "width": 8.67327880859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "46",
+          "bbox_percent": {
+            "x": 52.34625244140625,
+            "y": 26.804123711340207,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "7",
+          "bbox_percent": {
+            "x": 65.67312622070312,
+            "y": 26.804123711340207,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "32.33",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 26.804123711340207,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "36.38",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 26.804123711340207,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC01-02",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 31.021555763823805,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Guide roller",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 31.021555763823805,
+            "width": 8.3995361328125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "134",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 31.021555763823805,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "8",
+          "bbox_percent": {
+            "x": 65.67312622070312,
+            "y": 31.021555763823805,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "48.37",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 31.021555763823805,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "53.92",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 31.021555763823805,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC01-03",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 35.23898781630741,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Sensor cover",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 35.23898781630741,
+            "width": 9.5738525390625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "291",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 35.23898781630741,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "20.74",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 35.23898781630741,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "24.74",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 35.23898781630741,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC01-04",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 39.456419868791,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Coupling insert",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 39.456419868791,
+            "width": 10.83941650390625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "357",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 39.456419868791,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "77.87",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 39.456419868791,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "81.90",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 39.456419868791,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC01-05",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 43.673851921274604,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Thrust washer",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 43.673851921274604,
+            "width": 10.29510498046875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "335",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 43.673851921274604,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "55.94",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 43.673851921274604,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "56.62",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 43.673851921274604,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC01-06",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 47.891283973758206,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Spacer ring",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 47.891283973758206,
+            "width": 8.30987548828125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "200",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 47.891283973758206,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "22.04",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 47.891283973758206,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "23.66",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 47.891283973758206,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "text": "1363.0",
+        "bbox_percent": {
+          "x": 50.764892578125,
+          "y": 51.546391752577314,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "item_boxes_count_total": {
+        "text": "17.0",
+        "bbox_percent": {
+          "x": 64.54364013671875,
+          "y": 51.546391752577314,
+          "width": 3.1627197265624996,
+          "height": 1.143410994611059
+        }
+      },
+      "total_net_weight": {
+        "text": "257.29",
+        "bbox_percent": {
+          "x": 76.014892578125,
+          "y": 51.546391752577314,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_gross_weight": {
+        "text": "277.22",
+        "bbox_percent": {
+          "x": 87.514892578125,
+          "y": 51.546391752577314,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      }
+    },
+    "sender": {
+      "text": "Amber Loom Components",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 13.402061855670103,
+        "width": 23.3447265625,
+        "height": 1.4072750702905341
+      }
+    },
+    "consignee": {
+      "text": "Demo Import Services 101",
+      "bbox_percent": {
+        "x": 52.5,
+        "y": 13.402061855670103,
+        "width": 23.67578125,
+        "height": 1.4072750702905341
+      }
+    }
+  },
+  "document_fields": {
+    "invoice_number": "DEMO-PL-4601",
+    "document_date": "2026-11-04"
+  },
+  "group_annotations": [
+    {
+      "rows_1based": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "item_boxes_count": {
+        "value": 2,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "2",
+        "bbox_percent": {
+          "x": 65.63836669921875,
+          "y": 41.611996251171504,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    }
+  ]
+}

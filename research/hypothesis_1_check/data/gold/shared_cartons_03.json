@@ -1,0 +1,676 @@
+{
+  "document_id": "shared_cartons_03",
+  "image": "shared_cartons_03.png",
+  "expected_output": {
+    "sender": "Cinder Works Components",
+    "consignee": "Demo Import Services 103",
+    "items": [
+      {
+        "item_article": "SC03-01",
+        "item_description": "Bearing housing",
+        "item_quantity": {
+          "value": 333,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 39.55,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 40.67,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC03-02",
+        "item_description": "Terminal block",
+        "item_quantity": {
+          "value": 113,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 51.96,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 56.4,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC03-03",
+        "item_description": "Valve sleeve",
+        "item_quantity": {
+          "value": 306,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 74.45,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 81.04,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC03-04",
+        "item_description": "Coupling insert",
+        "item_quantity": {
+          "value": 378,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 36.12,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 41.59,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 3,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC03-05",
+        "item_description": "Mounting bracket",
+        "item_quantity": {
+          "value": 41,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 69.05,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 70.9,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 4,
+          "unit": "box"
+        }
+      },
+      {
+        "item_article": "SC03-06",
+        "item_description": "Sensor cover",
+        "item_quantity": {
+          "value": 158,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 50.88,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 58.27,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC03-07",
+        "item_description": "Thrust washer",
+        "item_quantity": {
+          "value": 35,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 17.73,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 27.07,
+          "unit": "kg"
+        }
+      },
+      {
+        "item_article": "SC03-08",
+        "item_description": "Retaining plate",
+        "item_quantity": {
+          "value": 293,
+          "unit": "pcs"
+        },
+        "item_net_weight": {
+          "value": 50.97,
+          "unit": "kg"
+        },
+        "item_gross_weight": {
+          "value": 53.32,
+          "unit": "kg"
+        },
+        "item_boxes_count": {
+          "value": 1,
+          "unit": "box"
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "value": 1657.0,
+        "unit": "pcs"
+      },
+      "item_boxes_count_total": {
+        "value": 23.0,
+        "unit": "box"
+      },
+      "total_net_weight": {
+        "value": 390.71,
+        "unit": "kg"
+      },
+      "total_gross_weight": {
+        "value": 429.26,
+        "unit": "kg"
+      }
+    }
+  },
+  "evidence": {
+    "items": [
+      {
+        "item_article": {
+          "text": "SC03-01",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 26.804123711340207,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Bearing housing",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 26.804123711340207,
+            "width": 11.7447509765625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "333",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 26.804123711340207,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "39.55",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 26.804123711340207,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "40.67",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 26.804123711340207,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC03-02",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 31.021555763823805,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Terminal block",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 31.021555763823805,
+            "width": 10.565673828125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "113",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 31.021555763823805,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "51.96",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 31.021555763823805,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "56.40",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 31.021555763823805,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC03-03",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 35.23898781630741,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Valve sleeve",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 35.23898781630741,
+            "width": 9.213623046875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "306",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 35.23898781630741,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "74.45",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 35.23898781630741,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "81.04",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 35.23898781630741,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC03-04",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 39.456419868791,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Coupling insert",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 39.456419868791,
+            "width": 10.83941650390625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "378",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 39.456419868791,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "3",
+          "bbox_percent": {
+            "x": 65.67312622070312,
+            "y": 39.456419868791,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "36.12",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 39.456419868791,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "41.59",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 39.456419868791,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC03-05",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 43.673851921274604,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Mounting bracket",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 43.673851921274604,
+            "width": 12.4652099609375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "41",
+          "bbox_percent": {
+            "x": 52.34625244140625,
+            "y": 43.673851921274604,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "4",
+          "bbox_percent": {
+            "x": 65.67312622070312,
+            "y": 43.673851921274604,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "69.05",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 43.673851921274604,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "70.90",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 43.673851921274604,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC03-06",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 47.891283973758206,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Sensor cover",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 47.891283973758206,
+            "width": 9.5738525390625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "158",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 47.891283973758206,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "50.88",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 47.891283973758206,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "58.27",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 47.891283973758206,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC03-07",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 52.108716026241794,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Thrust washer",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 52.108716026241794,
+            "width": 10.29510498046875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "35",
+          "bbox_percent": {
+            "x": 52.34625244140625,
+            "y": 52.108716026241794,
+            "width": 1.8074951171875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "17.73",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 52.108716026241794,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "27.07",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 52.108716026241794,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      },
+      {
+        "item_article": {
+          "text": "SC03-08",
+          "bbox_percent": {
+            "x": 6.668243408203126,
+            "y": 56.3261480787254,
+            "width": 6.41351318359375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_description": {
+          "text": "Retaining plate",
+          "bbox_percent": {
+            "x": 16.125,
+            "y": 56.3261480787254,
+            "width": 10.84100341796875,
+            "height": 1.143410994611059
+          }
+        },
+        "item_quantity": {
+          "text": "293",
+          "bbox_percent": {
+            "x": 51.894378662109375,
+            "y": 56.3261480787254,
+            "width": 2.71124267578125,
+            "height": 1.143410994611059
+          }
+        },
+        "item_boxes_count": {
+          "text": "1",
+          "bbox_percent": {
+            "x": 65.67312622070312,
+            "y": 56.3261480787254,
+            "width": 0.90374755859375,
+            "height": 1.143410994611059
+          }
+        },
+        "item_net_weight": {
+          "text": "50.97",
+          "bbox_percent": {
+            "x": 76.46676635742188,
+            "y": 56.3261480787254,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        },
+        "item_gross_weight": {
+          "text": "53.32",
+          "bbox_percent": {
+            "x": 87.96676635742188,
+            "y": 56.3261480787254,
+            "width": 4.06646728515625,
+            "height": 1.143410994611059
+          }
+        }
+      }
+    ],
+    "totals": {
+      "total_quantity": {
+        "text": "1657.0",
+        "bbox_percent": {
+          "x": 50.764892578125,
+          "y": 59.98125585754451,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "item_boxes_count_total": {
+        "text": "23.0",
+        "bbox_percent": {
+          "x": 64.54364013671875,
+          "y": 59.98125585754451,
+          "width": 3.1627197265624996,
+          "height": 1.143410994611059
+        }
+      },
+      "total_net_weight": {
+        "text": "390.71",
+        "bbox_percent": {
+          "x": 76.014892578125,
+          "y": 59.98125585754451,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      },
+      "total_gross_weight": {
+        "text": "429.26",
+        "bbox_percent": {
+          "x": 87.514892578125,
+          "y": 59.98125585754451,
+          "width": 4.97021484375,
+          "height": 1.143410994611059
+        }
+      }
+    },
+    "sender": {
+      "text": "Cinder Works Components",
+      "bbox_percent": {
+        "x": 4.25,
+        "y": 13.402061855670103,
+        "width": 24.0087890625,
+        "height": 1.4072750702905341
+      }
+    },
+    "consignee": {
+      "text": "Demo Import Services 103",
+      "bbox_percent": {
+        "x": 52.5,
+        "y": 13.402061855670103,
+        "width": 23.67578125,
+        "height": 1.4072750702905341
+      }
+    }
+  },
+  "document_fields": {
+    "invoice_number": "DEMO-PL-4603",
+    "document_date": "2026-11-06"
+  },
+  "group_annotations": [
+    {
+      "rows_1based": [
+        1,
+        2,
+        3
+      ],
+      "item_boxes_count": {
+        "value": 10,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "10",
+        "bbox_percent": {
+          "x": 65.1517333984375,
+          "y": 31.06841611996251,
+          "width": 1.946533203125,
+          "height": 1.2313656865042175
+        }
+      }
+    },
+    {
+      "rows_1based": [
+        6,
+        7
+      ],
+      "item_boxes_count": {
+        "value": 5,
+        "unit": "box"
+      },
+      "evidence": {
+        "text": "5",
+        "bbox_percent": {
+          "x": 65.63836669921875,
+          "y": 50.04686035613871,
+          "width": 0.9732666015625,
+          "height": 1.2313656865042175
+        }
+      }
+    }
+  ]
+}
