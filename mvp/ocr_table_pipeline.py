@@ -15,6 +15,11 @@ import requests
 from openai import APIConnectionError, OpenAI
 from PIL import Image
 
+if __package__:
+    from .invoice_validation import validate_invoice
+else:
+    from invoice_validation import validate_invoice
+
 
 OCR_URL = "https://ocr.api.cloud.yandex.net/ocr/v1/recognizeText"
 AI_STUDIO_URL = "https://ai.api.cloud.yandex.net/v1"
@@ -380,9 +385,9 @@ def _build_model_input(
         {
             "type": "input_text",
             "text": (
-                "Выше приведены независимые эталонные примеры других "
-                "поставок. Не включай их данные в результат. "
-                "Обработай только новые страницы ниже. Они относятся "
+                ("Выше приведены независимые эталонные примеры других "
+                 "поставок. Не включай их данные в результат. " if few_shot_pairs else "")
+                + "Обработай только новые страницы ниже. Они относятся "
                 "к одной поставке. OCR JSON является вспомогательным; "
                 "проверяй его по изображению. Верни только валидный JSON."
             ),
@@ -418,6 +423,7 @@ def run_documents_pipeline(
     max_output_tokens: int = 40000,
     background_timeout_seconds: int = 3600,
     max_pages: int = DEFAULT_MAX_PAGES,
+    document_type: str = "packing_list",
     resume_response_id: str | None = None,
     stage_callback: StageCallback | None = None,
     response_id_callback: ResponseIdCallback | None = None,
@@ -435,10 +441,17 @@ def run_documents_pipeline(
     if not document_paths:
         raise ValueError("Не переданы документы")
     project_dir = Path(project_dir)
-    prompt_path = project_dir / "system-prompt" / "customs-declaration-system-prompt.md"
+    prompt_names = {
+        "packing_list": "customs-declaration-system-prompt.md",
+        "commercial_invoice": "commercial-invoice-system-prompt.md",
+    }
+    if document_type not in prompt_names:
+        raise ValueError(f"Неизвестный тип документа: {document_type}")
+    prompt_path = project_dir / "system-prompt" / prompt_names[document_type]
     image_dir = project_dir / "documents" / "few-shot_raw"
     annotation_dir = project_dir / "documents" / "few-shot_labelled"
-    for required in (prompt_path, image_dir, annotation_dir):
+    required_paths = (prompt_path, image_dir, annotation_dir) if document_type == "packing_list" else (prompt_path,)
+    for required in required_paths:
         if not required.exists():
             raise FileNotFoundError(f"Не найдено: {required}")
 
@@ -456,24 +469,21 @@ def run_documents_pipeline(
             stage_callback("processing_ocr")
         # Каждая пара «эталонное изображение + ручной JSON» становится
         # отдельным few-shot примером для основной модели.
-        examples = sorted(
-            path for path in image_dir.iterdir()
-            if path.is_file() and path.suffix.lower() in IMAGE_SUFFIXES
-        )
-        if not examples:
-            raise ValueError(f"В {image_dir} нет few-shot изображений")
         few_shot_pairs = []
-        for path in examples:
-            annotation_path = _annotation_path(annotation_dir, path)
-            few_shot_pairs.append(
-                {
+        if document_type == "packing_list":
+            examples = sorted(
+                path for path in image_dir.iterdir()
+                if path.is_file() and path.suffix.lower() in IMAGE_SUFFIXES
+            )
+            if not examples:
+                raise ValueError(f"В {image_dir} нет few-shot изображений")
+            for path in examples:
+                annotation_path = _annotation_path(annotation_dir, path)
+                few_shot_pairs.append({
                     "document_id": path.name,
                     "image_path": path,
-                    "expected_annotation": json.loads(
-                        annotation_path.read_text(encoding="utf-8")
-                    ),
-                }
-            )
+                    "expected_annotation": json.loads(annotation_path.read_text(encoding="utf-8")),
+                })
 
         # PDF временно преобразуется в изображения страниц. Обычная картинка
         # остаётся одной страницей. Временные файлы удалятся автоматически.
@@ -551,9 +561,17 @@ def run_documents_pipeline(
     # Интерфейс работает со словарём, поэтому текст модели обязательно должен
     # быть валидным JSON. Markdown-ограждение удаляет _parse_json_response.
     try:
-        return _parse_json_response(result_text)
+        result = _parse_json_response(result_text)
     except json.JSONDecodeError as error:
         raise RuntimeError("Qwen вернула невалидный JSON") from error
+    if document_type == "commercial_invoice":
+        # Иногда Qwen помещает весь ответ под ключом корневого JSON-пути.
+        if isinstance(result, dict) and result.keys() == {"/"}:
+            wrapped = result["/"]
+            if isinstance(wrapped, dict) and isinstance(wrapped.get("documents"), list):
+                result = wrapped
+        return validate_invoice(result)
+    return result
 
 
 def _legacy_run_pipeline(

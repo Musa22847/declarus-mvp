@@ -20,6 +20,10 @@ from xlsx_export import export_result_xlsx
 
 OUTPUT_DIR = Path(os.getenv("DECLARUS_OUTPUT_DIR", str(ROOT / "ui" / "output")))
 XLSX_MIME = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+DOCUMENT_TYPES = {
+    "packing_list": "Упаковочный лист",
+    "commercial_invoice": "Коммерческий инвойс",
+}
 STAGE_NAMES = {
     "processing_ocr": "Распознавание текста",
     "processing_qwen": "Извлечение данных",
@@ -80,6 +84,7 @@ def capture_upload(widget_key):
             "max_output_tokens": int(os.getenv("MAX_OUTPUT_TOKENS", "40000")),
             "background_timeout_seconds": int(os.getenv("BACKGROUND_TIMEOUT_SECONDS", "3600")),
             "max_pages": 10,
+            "document_type": st.session_state["document_type"],
         }
         job = store.create(uploaded.name, uploaded.getvalue(), settings)
         st.query_params["job_id"] = job["job_id"]
@@ -190,9 +195,19 @@ def open_job(job_id):
 
 if selected_page == "Новая обработка":
     st.title("Распознавание документов")
-    st.caption("Загрузите упаковочный лист — сервис подготовит Excel-файл с распознанными данными")
     job_id = st.query_params.get("job_id")
     if not job_id:
+        document_type = st.radio(
+            "Тип документа",
+            list(DOCUMENT_TYPES),
+            format_func=DOCUMENT_TYPES.__getitem__,
+            horizontal=True,
+            key="document_type",
+        )
+        st.caption(
+            f"Загрузите {DOCUMENT_TYPES[document_type].lower()} "
+            "— сервис подготовит Excel-файл с распознанными данными"
+        )
         key = f"document-upload-{st.session_state.get('upload_generation', 0)}"
         st.file_uploader("Перетащите файл сюда", type=["webp", "png", "jpg", "jpeg", "pdf"],
                          accept_multiple_files=False, key=key,
@@ -208,6 +223,7 @@ if selected_page == "Новая обработка":
             st.error("Задание не найдено. Проверьте ссылку или откройте задание из истории.")
         else:
             st.success(f"Документ «{job['original_name']}» уже загружен")
+            st.caption(DOCUMENT_TYPES[job["settings"].get("document_type", "packing_list")])
             st.caption(f"Размер: {job['source_size'] / 1024:.1f} КБ")
             if job["status"] == "uploaded":
                 if st.button("Начать обработку", type="primary"):
@@ -234,6 +250,7 @@ else:
     for job in jobs:
         with st.container(border=True):
             st.text(job["original_name"])
+            st.caption(DOCUMENT_TYPES[job["settings"].get("document_type", "packing_list")])
             st.caption(datetime.fromtimestamp(job["created_at"]).strftime("%d.%m.%Y %H:%M"))
             st.write(labels[job["status"]])
             st.button("Открыть задание", key=f"open-{job['job_id']}",
