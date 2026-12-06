@@ -1,0 +1,670 @@
+{
+  "source_page": "https://www.gov.kz/org/kgd/documents/details/3671?lang=ru",
+  "source_xlsx": "https://www.gov.kz/uploads/2019/12/12/6426fca8e98672775ed567256844bb92_original.3867207.xlsx",
+  "source_sha256": "a9e6159dfa7736a0b60b3b7efa432d64b1bbd975f47ffcdd3e2ba3d464f79ad8",
+  "notes": [
+    "Коды сопоставлены со строками опубликованного сборника и проверены на наличие в локальных записях ТН ВЭД ЕАЭС Declarus (RAG/group-*/records.json).",
+    "Короткие наименования составлены по описаниям сборника. Полные описания передают характеристики источника в редакционной формулировке. Строки инвойсов в этой выборке отсутствуют.",
+    "Каждая строка представляет один товар. Составитель сверил признаки товара с локальным справочником и описанием в решении. Независимая проверка декларантом не проводилась.",
+    "Все 35 кодов также присутствуют среди записей RAG/e5_index.npz."
+  ],
+  "rows": [
+    {
+      "excel_row": 2,
+      "code": "7403210000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 2,
+      "classification_path": [
+        {
+          "code": "7403",
+          "description": "Медь рафинированная и сплавы медные необработанные:"
+        },
+        {
+          "code": "7403210000",
+          "description": "сплавы на основе меди и цинка (латуни)"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.74_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 3
+    },
+    {
+      "excel_row": 3,
+      "code": "8436100000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 35,
+      "classification_path": [
+        {
+          "code": "8436",
+          "description": "Оборудование для сельского хозяйства, садоводства, лесного хозяйства, птицеводства или пчеловодства, включая оборудование для проращивания семян с механическими или нагревательными устройствами, прочее; инкубаторы для птицеводства и брудеры:"
+        },
+        {
+          "code": "8436100000",
+          "description": "машины и механизмы для приготовления кормов для животных"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.84_2022_01.11.2026.pdf",
+      "local_tariff_pdf_page": 70
+    },
+    {
+      "excel_row": 4,
+      "code": "3923210000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 58,
+      "classification_path": [
+        {
+          "code": "3923",
+          "description": "Изделия для транспортировки или упаковки товаров, из пластмасс; пробки, крышки, колпаки и другие укупорочные средства, из пластмасс:"
+        },
+        {
+          "code": "3923210000",
+          "description": "из полимеров этилена"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.39_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 28
+    },
+    {
+      "excel_row": 5,
+      "code": "4902100000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 67,
+      "classification_path": [
+        {
+          "code": "4902",
+          "description": "Газеты, журналы и прочие периодические издания, иллюстрированные или неиллюстрированные, содержащие или не содержащие рекламный материал:"
+        },
+        {
+          "code": "4902100000",
+          "description": "издаваемые не менее четырех раз в неделю"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.49_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 2
+    },
+    {
+      "excel_row": 6,
+      "code": "3306900000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 107,
+      "classification_path": [
+        {
+          "code": "3306",
+          "description": "Средства для гигиены полости рта или зубов, включая фиксирующие порошки и пасты для зубных протезов; нити, используемые для очистки межзубных промежутков (зубной шелк), в индивидуальной упаковке для розничной продажи:"
+        },
+        {
+          "code": "3306900000",
+          "description": "прочие"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.33_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 5
+    },
+    {
+      "excel_row": 7,
+      "code": "8302500000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 118,
+      "classification_path": [
+        {
+          "code": "8302",
+          "description": "Крепежная арматура, фурнитура и аналогичные изделия из недрагоценных металлов, используемые для мебели, дверей, лестниц, окон, штор, в салонах транспортных средств, шорных изделий, чемоданов, ящиков, шкатулок или аналогичных изделий; вешалки для шляп, крючки для шляп, кронштейны и аналогичные изделия из недрагоценных металлов; мебельные колеса с крепежными приспособлениями из недрагоценных металлов; автоматические устройства из недрагоценных металлов для закрывания дверей:"
+        },
+        {
+          "code": "8302500000",
+          "description": "вешалки для шляп, крючки для шляп, кронштейны и аналогичные изделия"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.83_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 3
+    },
+    {
+      "excel_row": 8,
+      "code": "2620110000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 121,
+      "classification_path": [
+        {
+          "code": "2620",
+          "description": "Шлак, зола и остатки (кроме образующихся в производстве черных металлов), содержащие металлы, мышьяк или их соединения:"
+        },
+        {
+          "code": "2620110000",
+          "description": "гартцинк"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.26_2022_24.08.2026.pdf",
+      "local_tariff_pdf_page": 4
+    },
+    {
+      "excel_row": 9,
+      "code": "8479100000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 184,
+      "classification_path": [
+        {
+          "code": "8479",
+          "description": "Машины и механические устройства, имеющие индивидуальные функции, в другом месте данной группы не поименованные или не включенные:"
+        },
+        {
+          "code": "8479100000",
+          "description": "оборудование для общественных работ, строительства или других аналогичных работ"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.84_2022_01.11.2026.pdf",
+      "local_tariff_pdf_page": 124
+    },
+    {
+      "excel_row": 10,
+      "code": "9027300000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 201,
+      "classification_path": [
+        {
+          "code": "9027",
+          "description": "Приборы и аппаратура для физического или химического анализа (например, поляриметры, рефрактометры, спектрометры, газо- или дымоанализаторы); приборы и аппаратура для измерения или контроля вязкости, пористости, расширения, поверхностного натяжения или аналогичные; приборы и аппаратура для измерения или контроля количества тепла, звука или света (включая экспонометры); микротомы:"
+        },
+        {
+          "code": "9027300000",
+          "description": "спектрометры, спектрофотометры и спектрографы, основанные на действии оптического излучения (ультрафиолетового, видимой части спектра, инфракрасного)"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.90_2022_01.11.2026.pdf",
+      "local_tariff_pdf_page": 23
+    },
+    {
+      "excel_row": 11,
+      "code": "3801100000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 231,
+      "classification_path": [
+        {
+          "code": "3801",
+          "description": "Графит искусственный; графит коллоидный или полуколлоидный; продукты, полученные на основе графита или прочего углерода, в виде паст, блоков, пластин или прочих полуфабрикатов:"
+        },
+        {
+          "code": "3801100000",
+          "description": "графит искусственный"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.38_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 4
+    },
+    {
+      "excel_row": 12,
+      "code": "6904100000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 252,
+      "classification_path": [
+        {
+          "code": "6904",
+          "description": "Кирпичи строительные, блоки для полов, камни керамические несущие или для заполнения балочных конструкций и аналогичные изделия из керамики:"
+        },
+        {
+          "code": "6904100000",
+          "description": "кирпичи строительные"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/upload/files/catr/ett/ru.69_2022_08.05.2022.pdf",
+      "local_tariff_pdf_page": 3
+    },
+    {
+      "excel_row": 13,
+      "code": "7308300000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 271,
+      "classification_path": [
+        {
+          "code": "7308",
+          "description": "Металлоконструкции из черных металлов (кроме сборных строительных конструкций товарной позиции 9406) и их части (например, мосты и их секции, ворота шлюзов, башни, решетчатые мачты, перекрытия для крыш, строительные фермы, двери и окна и их рамы, пороги для дверей, жалюзи, балюстрады, опоры и колонны); листы, прутки, уголки, фасонные профили, трубы и аналогичные изделия, из черных металлов, предназначенные для использования в металлоконструкциях:"
+        },
+        {
+          "code": "7308300000",
+          "description": "двери, окна и их рамы и пороги для дверей"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.73_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 21
+    },
+    {
+      "excel_row": 14,
+      "code": "2516110000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 326,
+      "classification_path": [
+        {
+          "code": "2516",
+          "description": "Гранит, порфир, базальт, песчаник и камень для памятников или строительства прочий, грубо раздробленные или нераздробленные, распиленные или нераспиленные, либо разделенные другим способом на блоки или плиты прямоугольной (включая квадратную) формы:"
+        },
+        {
+          "code": "2516110000",
+          "description": "необработанный или грубо раздробленный"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.25_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 5
+    },
+    {
+      "excel_row": 15,
+      "code": "3305300000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 334,
+      "classification_path": [
+        {
+          "code": "3305",
+          "description": "Средства для волос:"
+        },
+        {
+          "code": "3305300000",
+          "description": "лаки для волос"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.33_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 4
+    },
+    {
+      "excel_row": 16,
+      "code": "4901990000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 336,
+      "classification_path": [
+        {
+          "code": "4901",
+          "description": "Печатные книги, брошюры, листовки и аналогичные печатные материалы, сброшюрованные или в виде отдельных листов:"
+        },
+        {
+          "code": "4901990000",
+          "description": "прочие"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.49_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 2
+    },
+    {
+      "excel_row": 17,
+      "code": "8535400000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 397,
+      "classification_path": [
+        {
+          "code": "8535",
+          "description": "Аппаратура электрическая для коммутации или защиты электрических цепей или для подсоединений к электрическим цепям или в электрических цепях (например, выключатели, переключатели, прерыватели, плавкие предохранители, молниеотводы, ограничители напряжения, гасители скачков напряжения, токоприемники, токосъемники и прочие соединители, соединительные коробки) на напряжение более 1000 В:"
+        },
+        {
+          "code": "8535400000",
+          "description": "молниеотводы, ограничители напряжения и гасители скачков напряжения"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.85_2022_01.11.2026.pdf",
+      "local_tariff_pdf_page": 101
+    },
+    {
+      "excel_row": 18,
+      "code": "7322110000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 416,
+      "classification_path": [
+        {
+          "code": "7322",
+          "description": "Радиаторы для центрального отопления с неэлектрическим нагревом и их части, из черных металлов; воздухонагреватели и распределительные устройства для подачи горячего воздуха (включая устройства для подачи также свежего или кондиционированного воздуха) с неэлектрическим нагревом, оборудованные встроенным вентилятором или воздуходувкой с приводом от двигателя и их части, из черных металлов:"
+        },
+        {
+          "code": "7322110000",
+          "description": "из чугунного литья"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.73_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 35
+    },
+    {
+      "excel_row": 19,
+      "code": "8523210000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 439,
+      "classification_path": [
+        {
+          "code": "8523",
+          "description": "Диски, ленты, твердотельные энергонезависимые устройства хранения данных, \"интеллектуальные карточки\" и другие носители для записи звука или других явлений, записанные или незаписанные, включая матрицы и мастер-диски для изготовления дисков, кроме изделий группы 37:"
+        },
+        {
+          "code": "8523210000",
+          "description": "карточки, содержащие магнитную полоску"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.85_2022_01.11.2026.pdf",
+      "local_tariff_pdf_page": 39
+    },
+    {
+      "excel_row": 20,
+      "code": "4201000000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 757,
+      "classification_path": [
+        {
+          "code": "4201000000",
+          "description": "Изделия шорно-седельные и упряжь для любых животных (включая постромки, поводья, наколенники, намордники, попоны, переметные сумы, собачьи попоны и аналогичные изделия), изготовленные из любого материала"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/upload/files/catr/ett/ru.42_2022.pdf",
+      "local_tariff_pdf_page": 2
+    },
+    {
+      "excel_row": 21,
+      "code": "2522200000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 878,
+      "classification_path": [
+        {
+          "code": "2522",
+          "description": "Известь негашеная, гашеная и гидравлическая, кроме оксида и гидроксида кальция, указанных в товарной позиции 2825:"
+        },
+        {
+          "code": "2522200000",
+          "description": "известь гашеная"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.25_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 8
+    },
+    {
+      "excel_row": 22,
+      "code": "2833210000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 2660,
+      "classification_path": [
+        {
+          "code": "2833",
+          "description": "Сульфаты; квасцы; пероксосульфаты (персульфаты):"
+        },
+        {
+          "code": "2833210000",
+          "description": "магния"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.28_2022_17.08.2026.pdf",
+      "local_tariff_pdf_page": 13
+    },
+    {
+      "excel_row": 23,
+      "code": "2833250000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 2663,
+      "classification_path": [
+        {
+          "code": "2833",
+          "description": "Сульфаты; квасцы; пероксосульфаты (персульфаты):"
+        },
+        {
+          "code": "2833250000",
+          "description": "меди"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.28_2022_17.08.2026.pdf",
+      "local_tariff_pdf_page": 13
+    },
+    {
+      "excel_row": 24,
+      "code": "2905310000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 2881,
+      "classification_path": [
+        {
+          "code": "2905",
+          "description": "Спирты ациклические и их галогенированные, сульфированные, нитрованные или нитрозированные производные:"
+        },
+        {
+          "code": "2905310000",
+          "description": "этиленгликоль (этандиол)"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.29_2022_11.07.2026.pdf",
+      "local_tariff_pdf_page": 10
+    },
+    {
+      "excel_row": 25,
+      "code": "6810910000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 2968,
+      "classification_path": [
+        {
+          "code": "6810",
+          "description": "Изделия из цемента, бетона или искусственного камня, неармированные или армированные:"
+        },
+        {
+          "code": "6810910000",
+          "description": "сборные строительные блоки для строительства, включая жилищное"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/upload/files/catr/ett/ru.68_2022_25.04.2022.pdf",
+      "local_tariff_pdf_page": 7
+    },
+    {
+      "excel_row": 26,
+      "code": "4819100000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 3172,
+      "classification_path": [
+        {
+          "code": "4819",
+          "description": "Картонки, ящики, коробки, мешки, пакеты и другая упаковочная тара, из бумаги, картона, целлюлозной ваты или полотна из целлюлозных волокон; коробки для картотек, лотки для писем и аналогичные изделия, из бумаги или картона, используемые в учреждениях, магазинах или в аналогичных целях:"
+        },
+        {
+          "code": "4819100000",
+          "description": "картонки, ящики и коробки, из гофрированной бумаги или гофрированного картона"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.48_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 22
+    },
+    {
+      "excel_row": 27,
+      "code": "3924100000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 3342,
+      "classification_path": [
+        {
+          "code": "3924",
+          "description": "Посуда столовая и кухонная, приборы столовые и кухонные принадлежности, прочие предметы домашнего обихода и предметы гигиены или туалета, из пластмасс:"
+        },
+        {
+          "code": "3924100000",
+          "description": "посуда столовая и кухонная"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.39_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 29
+    },
+    {
+      "excel_row": 28,
+      "code": "8306300000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 3486,
+      "classification_path": [
+        {
+          "code": "8306",
+          "description": "Колокола, гонги и аналогичные изделия неэлектрические, из недрагоценных металлов; статуэтки и другие украшения из недрагоценных металлов; рамы для фотографий, картин или аналогичные рамы, из недрагоценных металлов; зеркала из недрагоценных металлов:"
+        },
+        {
+          "code": "8306300000",
+          "description": "рамы для фотографий, картин или аналогичные рамы; зеркала"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.83_2022_08.03.2026.pdf",
+      "local_tariff_pdf_page": 5
+    },
+    {
+      "excel_row": 29,
+      "code": "2207200000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 3794,
+      "classification_path": [
+        {
+          "code": "2207",
+          "description": "Спирт этиловый неденатурированный с концентрацией спирта 80 об.% или более; этиловый спирт и прочие спиртовые настойки, денатурированные, любой концентрации:"
+        },
+        {
+          "code": "2207200000",
+          "description": "спирт этиловый и прочие спиртовые настойки, денатурированные, любой концентрации"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/upload/files/catr/ett/ru.22_2022_25.04.2022.pdf",
+      "local_tariff_pdf_page": 20
+    },
+    {
+      "excel_row": 30,
+      "code": "7117190000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 3920,
+      "classification_path": [
+        {
+          "code": "7117",
+          "description": "Бижутерия:"
+        },
+        {
+          "code": "7117190000",
+          "description": "прочие"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.71_2022_25.01.2026.pdf",
+      "local_tariff_pdf_page": 12
+    },
+    {
+      "excel_row": 31,
+      "code": "9105210000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 4037,
+      "classification_path": [
+        {
+          "code": "9105",
+          "description": "Часы, не предназначенные для ношения на себе или с собой, прочие:"
+        },
+        {
+          "code": "9105210000",
+          "description": "приводимые в действие электричеством"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/upload/files/catr/ett/ru.91_2022.pdf",
+      "local_tariff_pdf_page": 4
+    },
+    {
+      "excel_row": 32,
+      "code": "7507120000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 5011,
+      "classification_path": [
+        {
+          "code": "7507",
+          "description": "Трубы, трубки и фитинги для них (например, муфты, колена, фланцы) никелевые:"
+        },
+        {
+          "code": "7507120000",
+          "description": "из никелевых сплавов"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/upload/files/catr/ett/ru.75_2022_25.04.2022.pdf",
+      "local_tariff_pdf_page": 3
+    },
+    {
+      "excel_row": 33,
+      "code": "8804000000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 5140,
+      "classification_path": [
+        {
+          "code": "8804000000",
+          "description": "Парашюты (включая управляемые парашюты и парапланы) и ротошюты; их части и принадлежности"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/upload/files/catr/ett/ru.88_2022.pdf",
+      "local_tariff_pdf_page": 6
+    },
+    {
+      "excel_row": 34,
+      "code": "1302120000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 5980,
+      "classification_path": [
+        {
+          "code": "1302",
+          "description": "Соки и экстракты растительные; пектиновые вещества, пектинаты и пектаты; агар-агар и другие клеи и загустители растительного происхождения, видоизмененные или невидоизмененные:"
+        },
+        {
+          "code": "1302120000",
+          "description": "из солодки"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/upload/files/catr/ett/ru.13_2022_25.04.2022.pdf",
+      "local_tariff_pdf_page": 2
+    },
+    {
+      "excel_row": 35,
+      "code": "2601110000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 6115,
+      "classification_path": [
+        {
+          "code": "2601",
+          "description": "Руды и концентраты железные, включая обожженный пирит:"
+        },
+        {
+          "code": "2601110000",
+          "description": "неагломерированные"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.26_2022_24.08.2026.pdf",
+      "local_tariff_pdf_page": 2
+    },
+    {
+      "excel_row": 36,
+      "code": "8714950000",
+      "short_name_origin": "составлено по опубликованному описанию товара",
+      "source_sheet": "Лист1",
+      "source_excel_row": 8581,
+      "classification_path": [
+        {
+          "code": "8714",
+          "description": "Части и принадлежности к транспортным средствам товарных позиций 8711 – 8713:"
+        },
+        {
+          "code": "8714950000",
+          "description": "седла"
+        }
+      ],
+      "local_tariff_source": "https://eec.eaeunion.org/comission/department/catr/ett/ru.2022/ru.87_2022_22.01.2026.pdf",
+      "local_tariff_pdf_page": 117
+    }
+  ]
+}
