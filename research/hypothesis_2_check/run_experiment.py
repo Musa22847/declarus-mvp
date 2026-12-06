@@ -93,37 +93,34 @@ def main():
         batch_size=32, normalize_embeddings=True, show_progress_bar=True,
     )
 
-    rows_by_input = {}
-    for column, input_kind in enumerate(("short_name", "full_description")):
-        texts = [field_text(product[column]) for product in products]
-        payload = {"documents": [{"items": [{"item_description": text} for text in texts]}]}
-        baseline = lookup_positions(payload)["positions"]
-        queries = model.encode(
-            [f"query: {text}" for text in texts],
-            batch_size=32, normalize_embeddings=True, show_progress_bar=False,
-        )
-        rows = []
-        for number, (text, product, query, baseline_row) in enumerate(
-            zip(texts, products, queries, baseline, strict=True), start=2,
-        ):
-            gold = product[2]
-            similarities = vectors @ query
-            order = np.argsort(-similarities, kind="stable")
-            baseline_top = [item["code"] for item in baseline_row["candidates"]]
-            assert baseline_top == codes[order[:3]].tolist()
-            heading_scores = heading_vectors @ query
-            selected = np.argsort(-heading_scores, kind="stable")[:3]
-            selected_prefixes = [prefixes[i] for i in selected]
-            eligible = np.isin(leaf_prefixes[order], selected_prefixes)
-            experiment_top = codes[order[eligible][:3]].tolist()
-            rows.append({
-                "excel_row": number, "input_kind": input_kind, "query": text, "gold_code": gold,
-                "baseline_top_3": baseline_top, "experiment_top_3": experiment_top,
-                "selected_headings": selected_prefixes,
-                "gold_heading_in_top_3": gold[:4] in selected_prefixes,
-                "baseline_hit": gold in baseline_top, "experiment_hit": gold in experiment_top,
-            })
-        rows_by_input[input_kind] = rows
+    texts = [field_text(product[0]) for product in products]
+    payload = {"documents": [{"items": [{"item_description": text} for text in texts]}]}
+    baseline = lookup_positions(payload)["positions"]
+    queries = model.encode(
+        [f"query: {text}" for text in texts],
+        batch_size=32, normalize_embeddings=True, show_progress_bar=False,
+    )
+    rows = []
+    for number, (text, product, query, baseline_row) in enumerate(
+        zip(texts, products, queries, baseline, strict=True), start=2,
+    ):
+        gold = product[2]
+        similarities = vectors @ query
+        order = np.argsort(-similarities, kind="stable")
+        baseline_top = [item["code"] for item in baseline_row["candidates"]]
+        assert baseline_top == codes[order[:3]].tolist()
+        heading_scores = heading_vectors @ query
+        selected = np.argsort(-heading_scores, kind="stable")[:3]
+        selected_prefixes = [prefixes[i] for i in selected]
+        eligible = np.isin(leaf_prefixes[order], selected_prefixes)
+        experiment_top = codes[order[eligible][:3]].tolist()
+        rows.append({
+            "excel_row": number, "input_kind": "short_name", "query": text, "gold_code": gold,
+            "baseline_top_3": baseline_top, "experiment_top_3": experiment_top,
+            "selected_headings": selected_prefixes,
+            "gold_heading_in_top_3": gold[:4] in selected_prefixes,
+            "baseline_hit": gold in baseline_top, "experiment_hit": gold in experiment_top,
+        })
 
     results = {
         "model": MODEL_ID, "revision": REVISION, "leaf_candidates": len(codes),
@@ -136,11 +133,10 @@ def main():
         "test_set_sha256": frozen["sha256"][DATASET.name],
         "bootstrap": {"replicates": BOOTSTRAP_REPLICATES, "seed": SEED, "unit": "paired products"},
         "primary_input": "short_name",
-        "results": {kind: summarize(rows) for kind, rows in rows_by_input.items()},
+        "results": {"short_name": summarize(rows)},
     }
-    rows = [row for group in rows_by_input.values() for row in group]
     with (HERE / "predictions.csv").open("w", encoding="utf-8-sig", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=rows[0].keys(), lineterminator=chr(10))
+        writer = csv.DictWriter(stream, fieldnames=rows[0].keys(), lineterminator="\n")
         writer.writeheader()
         for row in rows:
             writer.writerow({key: " ".join(value) if isinstance(value, list) else value

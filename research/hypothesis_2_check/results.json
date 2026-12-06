@@ -5,8 +5,8 @@
   "runtime": {
     "torch": "2.15.0",
     "sentence-transformers": "5.7.0",
-    "transformers": "5.24.0",
-    "numpy": "2.5.5"
+    "transformers": "4.57.1",
+    "numpy": "2.1.3"
   },
   "headings": 1228,
   "baseline_top_k_before_cutoff": 3,
@@ -35,22 +35,6 @@
       "improvements": 2,
       "regressions": 9,
       "gold_heading_in_top_3": 11,
-      "hypothesis_supported": false
-    },
-    "full_description": {
-      "products": 35,
-      "baseline_hits": 13,
-      "experiment_hits": 8,
-      "baseline_hit_at_3_percent": 37.142857142857146,
-      "experiment_hit_at_3_percent": 22.857142857142858,
-      "delta_pp": -14.285714285714285,
-      "paired_ci95_pp": [
-        -28.57142857142857,
-        0.0
-      ],
-      "improvements": 1,
-      "regressions": 6,
-      "gold_heading_in_top_3": 9,
       "hypothesis_supported": false
     }
   }
