@@ -10,7 +10,7 @@ import os
 MODEL_ID = "intfloat/multilingual-e5-base"
 REVISION = "d128750597153bb5987e10b1c3493a34e5a4502a"
 WEIGHTS_SHA256 = "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7"
-TOP_K = 5
+TOP_K = 3
 
 
 def field_text(field):
@@ -23,7 +23,7 @@ def load_search():
     import numpy as np
     from sentence_transformers import SentenceTransformer
 
-    index_default = Path(__file__).resolve().parents[2] / "RAG" / "e5_index.npz"
+    index_default = Path(__file__).resolve().parents[1] / "research" / "hypothesis_2_check" / "e5_index.npz"
     model_default = Path.home() / "Library" / "Caches" / "Declarus" / "multilingual-e5-base" / REVISION
     index_path = Path(os.getenv("DECLARUS_TNVED_INDEX_PATH") or index_default)
     model_dir = Path(os.getenv("DECLARUS_TNVED_MODEL_DIR") or model_default)

@@ -43,6 +43,8 @@ def process_job(store: JobStore, job: dict, *, pipeline=None, exporter=None, pro
     """Один запуск или продолжение; UI здесь не импортируется."""
     job_id = job["job_id"]
     result_path = Path(job["result_path"])
+    settings = dict(job["settings"])
+    tnved_lookup = settings.pop("tnved_lookup", False)
     try:
         if result_path.is_file():
             # Ключи API не нужны, если осталось только сформировать Excel.
@@ -61,20 +63,29 @@ def process_job(store: JobStore, job: dict, *, pipeline=None, exporter=None, pro
                 project_dir=Path(project_dir or ROOT / "mvp"),
                 document_paths=[Path(job["source_path"])],
                 job_id=job_id, username="local-user",
-                **job["settings"],
+                **settings,
                 resume_response_id=job["qwen_response_id"],
                 stage_callback=lambda stage: store.transition(job_id, stage),
                 response_id_callback=lambda response_id: store.set_response_id(job_id, response_id),
             )
             if not isinstance(result, dict):
                 raise TypeError("Модель вернула результат не в формате JSON-объекта")
+            result.pop("tnved_search", None)
             atomic_write(result_path, (json.dumps(result, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
         store.transition(job_id, "saving")
+        if tnved_lookup and "tnved_search" not in result:
+            if str(ROOT / "mvp") not in sys.path:
+                sys.path.insert(0, str(ROOT / "mvp"))
+            from tnved_search import lookup_positions
+
+            result["tnved_search"] = lookup_positions(result)
+            atomic_write(result_path, (json.dumps(result, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
         if exporter is None:
             sys.path.insert(0, str(ROOT / "mvp"))
             from xlsx_export import export_result_xlsx
             exporter = export_result_xlsx
-        exporter(result, Path(job["excel_path"]))
+        exporter({key: value for key, value in result.items() if key != "tnved_search"},
+                 Path(job["excel_path"]))
         if not Path(job["excel_path"]).is_file():
             raise RuntimeError("Excel-файл не сохранён")
         store.transition(job_id, "completed")

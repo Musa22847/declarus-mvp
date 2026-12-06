@@ -19,7 +19,8 @@ WORKDIR /app
 COPY requirements.txt . 
 
 # установка либ
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 \
+    && pip install --no-cache-dir -r requirements.txt
 
 # копирование папок в докер
 COPY ui ./ui

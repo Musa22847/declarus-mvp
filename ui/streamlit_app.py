@@ -16,6 +16,7 @@ for module_dir in (ROOT / "ui", ROOT / "mvp"):
         sys.path.insert(0, str(module_dir))
 
 from job_store import ACTIVE, STAGES, JobStore
+from tnved_search import TOP_K
 from xlsx_export import export_result_xlsx
 
 OUTPUT_DIR = Path(os.getenv("DECLARUS_OUTPUT_DIR", str(ROOT / "ui" / "output")))
@@ -102,7 +103,8 @@ def show_result_table(result):
         for index, item in enumerate(document.get("items", []) or [], 1):
             row = {"Документ": document.get("document_id", ""), "Позиция": index}
             for label, field in item.items():
-                row[label] = field.get("value") if isinstance(field, dict) else field
+                title = "Выбранный код ТН ВЭД" if label == "selected_tnved_code" else label
+                row[title] = field.get("value") if isinstance(field, dict) else field
                 if isinstance(field, dict) and field.get("unit"):
                     row[f"{label}: единица"] = field["unit"]
             rows.append(row)
@@ -114,6 +116,9 @@ def show_result_table(result):
 def render_status(job):
     """И этапы, и время берутся из SQLite, независимо от памяти сессии."""
     status = job["status"]
+    stage_names = STAGE_NAMES
+    if job["settings"].get("tnved_lookup"):
+        stage_names = {**STAGE_NAMES, "saving": "Подбор кодов ТН ВЭД и подготовка Excel"}
     end = job["finished_at"] or time.time()
     total = duration_text(end - job["started_at"]) if job["started_at"] else None
     if status == "queued":
@@ -124,7 +129,7 @@ def render_status(job):
         label = "Обработка завершилась ошибкой" + (f" · Прошло: {total}" if total else "")
         state = "error"
     else:
-        label, state = f"{STAGE_NAMES[status]} · Прошло: {total}", "running"
+        label, state = f"{stage_names[status]} · Прошло: {total}", "running"
     with st.status(label, state=state, expanded=True):
         for stage in STAGES:
             timing = job["stage_times"].get(stage)
@@ -133,17 +138,76 @@ def render_status(job):
             if timing["finished_at"]:
                 seconds = timing["finished_at"] - timing["started_at"]
                 cumulative = timing["finished_at"] - job["started_at"]
-                st.write(f"✓ {STAGE_NAMES[stage]}: {duration_text(seconds)}. "
+                st.write(f"✓ {stage_names[stage]}: {duration_text(seconds)}. "
                          f"Всего прошло: {duration_text(cumulative)}.")
             elif status == "failed":
-                st.write(f"{STAGE_NAMES[stage]}: этап не завершён.")
+                st.write(f"{stage_names[stage]}: этап не завершён.")
             else:
-                st.write(f"{STAGE_NAMES[stage]}… Прошло: "
+                st.write(f"{stage_names[stage]}… Прошло: "
                          f"{duration_text(time.time() - timing['started_at'])}.")
         if status == "queued":
             st.write("Задание сохранено. Worker обрабатывает документы по очереди.")
         if status == "failed":
             st.error(job["error_message"] or "Не удалось выполнить задание")
+
+
+def dismiss_tnved_dialog():
+    st.session_state.pop("tnved_dialog_job", None)
+
+
+@st.dialog("Подбор кодов ТН ВЭД", on_dismiss=dismiss_tnved_dialog)
+def ask_tnved_lookup(job_id):
+    st.write("Нужно ли подобрать коды ТН ВЭД для товарных позиций?")
+    yes, no = st.columns(2)
+    if yes.button("Да, подобрать", key=f"tnved-yes-{job_id}", type="primary"):
+        store.enqueue(job_id, tnved_lookup=True)
+        dismiss_tnved_dialog()
+        st.rerun()
+    if no.button("Нет, только Excel", key=f"tnved-no-{job_id}"):
+        store.enqueue(job_id, tnved_lookup=False)
+        dismiss_tnved_dialog()
+        st.rerun()
+
+
+def show_tnved_candidates(search, job_id):
+    st.subheader("Кандидаты ТН ВЭД")
+    st.caption("Показатель от −1 до 1 означает косинусное сходство описаний. "
+               "Классификацию товара следует проверить отдельно.")
+    positions = search["positions"]
+    reviewed = search.get("reviewed") is True
+    selections = {}
+    if not positions:
+        st.info("В документе нет распознанных товарных позиций.")
+    for row in positions:
+        document_index, item_index = row["document_index"], row["item_index"]
+        with st.container(border=True):
+            st.markdown(f"**Документ {document_index} · позиция {item_index}**")
+            if row["description"]:
+                st.text(row["description"])
+            else:
+                st.info("Описание отсутствует. Подбор для этой позиции недоступен.")
+            if row["article"]:
+                st.text(f"Артикул: {row['article']}")
+            if row["printed_hs_code"]:
+                st.text(f"Код HS из документа: {row['printed_hs_code']}")
+            candidates = row["candidates"][:TOP_K]
+            if candidates:
+                st.dataframe(candidates, hide_index=True, width="stretch", column_config={
+                    "code": "Код ТН ВЭД",
+                    "description": st.column_config.TextColumn("Расшифровка", width="large"),
+                    "similarity": st.column_config.NumberColumn("Сходство E5", format="%.3f"),
+                    "source_url": st.column_config.LinkColumn("Источник", display_text="ЕЭК"),
+                })
+            if not reviewed:
+                codes = [candidate["code"] for candidate in candidates]
+                code = st.selectbox(
+                    "Выбранный код ТН ВЭД", ["", *codes],
+                    format_func=lambda value: value or "Оставить без кода",
+                    key=f"tnved-choice-{job_id}-{document_index}-{item_index}",
+                    disabled=not candidates,
+                )
+                selections[(document_index, item_index)] = code or None
+    return selections
 
 
 def show_job_panel(job_id, was_active):
@@ -161,9 +225,28 @@ def show_job_panel(job_id, was_active):
     if job["status"] == "completed":
         try:
             result = json.loads(Path(job["result_path"]).read_text(encoding="utf-8"))
-            excel = Path(job["excel_path"]).read_bytes()
         except (OSError, ValueError):
             st.error("Не удалось прочитать сохранённый результат. Проверьте папку output.")
+            return
+        if job["settings"].get("tnved_lookup"):
+            search = result.get("tnved_search")
+            if not isinstance(search, dict):
+                st.error("Сохранённые кандидаты ТН ВЭД недоступны.")
+                return
+            selections = show_tnved_candidates(search, job_id)
+            if search.get("reviewed") is not True:
+                if st.button("Подтвердить и открыть Excel", type="primary", key=f"show-result-{job_id}"):
+                    try:
+                        store.confirm_tnved(job_id, selections, exporter=export_result_xlsx)
+                    except (OSError, ValueError) as error:
+                        st.error(f"Не удалось сохранить выбор: {error}")
+                    else:
+                        st.rerun()
+                return
+        try:
+            excel = Path(job["excel_path"]).read_bytes()
+        except OSError:
+            st.error("Не удалось прочитать сохранённый Excel. Проверьте папку output.")
             return
         st.subheader("Результат")
         show_result_table(result)
@@ -227,8 +310,9 @@ if selected_page == "Новая обработка":
             st.caption(f"Размер: {job['source_size'] / 1024:.1f} КБ")
             if job["status"] == "uploaded":
                 if st.button("Начать обработку", type="primary"):
-                    store.enqueue(job_id)
-                    st.rerun()
+                    st.session_state["tnved_dialog_job"] = job_id
+                if st.session_state.get("tnved_dialog_job") == job_id:
+                    ask_tnved_lookup(job_id)
             elif job["status"] == "failed":
                 st.caption("Повтор создаст новое задание и может выполнить новый платный запрос к Yandex.")
                 if st.button("Повторить обработку"):

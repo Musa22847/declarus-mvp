@@ -67,7 +67,7 @@ def export_result_xlsx(
         raise TypeError("Ожидается JSON-объект результата модели")
     # Отдельное представление для Excel: исходный ответ и сохранённый JSON
     # остаются полными. Черновик исключён также из необязательной детализации.
-    result = {key: value for key, value in result.items() if key != "declaration_draft"}
+    result = {key: value for key, value in result.items() if key not in {"declaration_draft", "tnved_search"}}
     if include_raw_text is None:
         include_raw_text = os.getenv("XLSX_INCLUDE_RAW_TEXT", "false").lower() in {"true", "1", "yes"}
     if include_details is None:
@@ -127,15 +127,21 @@ def export_result_xlsx(
                     field_names.append(name)
             item_records.append((scope, document_id, index, fields))
     item_rows = []
+    item_headers = ["Область", "Документ", "Позиция"]
+    for name in field_names:
+        if name == "selected_tnved_code":
+            item_headers.append("Выбранный код ТН ВЭД")
+        else:
+            item_headers.extend([name, f"{name}: единица"])
     for scope, document_id, index, fields in item_records:
         row = [scope, document_id, index]
         for name in field_names:
             field = fields.get(name, {})
-            row.extend([field.get("value"), field.get("unit")])
+            row.append(field.get("value"))
+            if name != "selected_tnved_code":
+                row.append(field.get("unit"))
         item_rows.append(row)
-    sheet("Товары", ["Область", "Документ", "Позиция"] + [
-        column for name in field_names for column in (name, f"{name}: единица")
-    ], item_rows)
+    sheet("Товары", item_headers, item_rows)
 
     # Реквизиты и итоговые значения выводим отдельно от товарных строк.
     requisites = []

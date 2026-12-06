@@ -24,6 +24,26 @@ docker compose logs --tail 50 worker
 docker compose stop
 ```
 
+## Подбор кодов ТН ВЭД ЕАЭС
+
+При запуске обработки можно включить подбор кодов. Для каждой позиции с
+распознанным описанием локальная модель `multilingual-e5-base` предлагает до трёх
+10-значных кодов по косинусному сходству со справочником. После проверки можно
+выбрать код или оставить поле пустым. Выбранный код сохраняется в JSON и Excel.
+
+Индекс входит в репозиторий. Для подбора скачайте [фиксированную версию модели
+E5](https://huggingface.co/intfloat/multilingual-e5-base/tree/d128750597153bb5987e10b1c3493a34e5a4502a)
+в локальную папку и задайте `DECLARUS_TNVED_MODEL_DIR` в `.env`. Например, если
+установлена команда `hf`:
+
+```sh
+hf download intfloat/multilingual-e5-base --revision d128750597153bb5987e10b1c3493a34e5a4502a --local-dir "$HOME/declarus-models/multilingual-e5-base"
+```
+
+Укажите абсолютный путь к скачанной папке в `.env`. На macOS по умолчанию
+Compose ищет модель в `~/Library/Caches/Declarus/multilingual-e5-base/<ревизия>`.
+Распознавание и выгрузка Excel доступны и без локальной модели E5.
+
 ## Данные и восстановление
 
 Результаты JSON/XLSX, оригиналы документов и база заданий находятся в `ui/output`.
@@ -41,6 +61,7 @@ docker compose stop
 - `ui/job_store.py` — задания и SQLite.
 - `ui/worker.py` — последовательная обработка и восстановление.
 - `mvp/ocr_table_pipeline.py` — обращения к Vision OCR и Qwen.
+- `mvp/tnved_search.py` — локальный подбор кодов ТН ВЭД.
 - `mvp/xlsx_export.py` — формирование Excel.
 - `mvp/system-prompt/` — инструкции модели.
 - `mvp/documents/few-shot_raw/` и `few-shot_labelled/` — обязательные эталонные пары.

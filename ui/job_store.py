@@ -118,11 +118,54 @@ class JobStore:
         with self.connect() as db:
             return [self.decode(row) for row in db.execute("SELECT * FROM jobs ORDER BY created_at DESC")]
 
-    def enqueue(self, job_id: str) -> bool:
+    def enqueue(self, job_id: str, *, tnved_lookup: bool | None = None) -> bool:
         # Только один вызов может перевести uploaded в queued, даже из двух вкладок.
         with self.connect() as db:
+            if tnved_lookup is not None:
+                return db.execute("""UPDATE jobs SET status='queued',
+                    settings=json_set(settings, '$.tnved_lookup', json(?))
+                    WHERE job_id=? AND status='uploaded'""",
+                                  (json.dumps(tnved_lookup), job_id)).rowcount == 1
             return db.execute("UPDATE jobs SET status='queued' WHERE job_id=? AND status='uploaded'",
                               (job_id,)).rowcount == 1
+
+    def confirm_tnved(self, job_id: str, selections: dict, *, exporter) -> None:
+        """Подтвердить выбор по номерам документа и позиции."""
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            job = self.decode(db.execute("SELECT * FROM jobs WHERE job_id=?", (job_id,)).fetchone())
+            if not job or job["status"] != "completed" or not job["settings"].get("tnved_lookup"):
+                raise ValueError("Подбор кодов для этого задания недоступен.")
+            result_path = Path(job["result_path"])
+            result = json.loads(result_path.read_text(encoding="utf-8"))
+            search = result.get("tnved_search")
+            if not isinstance(search, dict) or not isinstance(search.get("positions"), list):
+                raise ValueError("Кандидаты ТН ВЭД для этого задания отсутствуют.")
+            if search.get("reviewed") is True:
+                return
+
+            documents = result.get("documents") or []
+            if isinstance(documents, dict):
+                documents = [documents]
+            positions = {(row["document_index"], row["item_index"]): row for row in search["positions"]}
+            if selections.keys() != positions.keys():
+                raise ValueError("Список товарных позиций изменился. Откройте задание заново.")
+            for (document_index, item_index), code in selections.items():
+                row = positions[(document_index, item_index)]
+                if code is not None and (
+                    not isinstance(code, str) or not re.fullmatch(r"[0-9]{10}", code)
+                    or not any(candidate["code"] == code for candidate in row["candidates"])
+                ):
+                    raise ValueError(f"Код отсутствует среди кандидатов позиции {item_index}.")
+                item = documents[document_index - 1]["items"][item_index - 1]
+                item["selected_tnved_code"] = {"value": code}
+            search["reviewed"] = True
+
+            # JSON открывает скачивание только после успешной атомарной записи Excel.
+            # Блокировка SQLite не даёт второй вкладке одновременно подтвердить другой выбор.
+            data = (json.dumps(result, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+            exporter(result, Path(job["excel_path"]))
+            atomic_write(result_path, data)
 
     def claim_next(self) -> dict | None:
         with self.connect() as db:

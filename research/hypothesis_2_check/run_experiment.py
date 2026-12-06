@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 import re
+import sys
 
 os.environ["HF_HUB_OFFLINE"] = "1"
 os.environ["TRANSFORMERS_OFFLINE"] = "1"
@@ -21,6 +22,7 @@ DATASET = HERE / "test_set.xlsx"
 SOURCES = HERE / "test_set_sources.json"
 INDEX = HERE / "e5_index.npz"
 HEADINGS = HERE / "headings.json"
+BASELINE = HERE.parents[1] / "mvp" / "tnved_search.py"
 SEED = 20261206
 BOOTSTRAP_REPLICATES = 20_000
 
@@ -70,10 +72,11 @@ def main():
     frozen = json.loads((HERE / "test_set_manifest.json").read_text(encoding="utf-8"))
     for path in (DATASET, SOURCES):
         assert digest(path) == frozen["sha256"][path.name], f"Frozen file changed: {path.name}"
-    for path in (INDEX, HEADINGS, HERE / "tnved_search.py"):
+    for path in (INDEX, HEADINGS, BASELINE):
         assert digest(path) == frozen["sha256"][path.name], f"Frozen file changed: {path.name}"
     products = read_products()
     os.environ["DECLARUS_TNVED_INDEX_PATH"] = str(INDEX)
+    sys.path.insert(0, str(BASELINE.parent))
     from tnved_search import MODEL_ID, REVISION, TOP_K, field_text, load_search, lookup_positions
 
     model, vectors, chunks = load_search()
@@ -106,7 +109,7 @@ def main():
             gold = product[2]
             similarities = vectors @ query
             order = np.argsort(-similarities, kind="stable")
-            baseline_top = [item["code"] for item in baseline_row["candidates"][:3]]
+            baseline_top = [item["code"] for item in baseline_row["candidates"]]
             assert baseline_top == codes[order[:3]].tolist()
             heading_scores = heading_vectors @ query
             selected = np.argsort(-heading_scores, kind="stable")[:3]
@@ -128,7 +131,7 @@ def main():
                     ("torch", "sentence-transformers", "transformers", "numpy")},
         "headings": len(prefixes), "baseline_top_k_before_cutoff": TOP_K,
         "index_sha256": digest(INDEX),
-        "baseline_code_sha256": digest(HERE / "tnved_search.py"),
+        "baseline_code_sha256": digest(BASELINE),
         "headings_sha256": digest(HEADINGS),
         "test_set_sha256": frozen["sha256"][DATASET.name],
         "bootstrap": {"replicates": BOOTSTRAP_REPLICATES, "seed": SEED, "unit": "paired products"},

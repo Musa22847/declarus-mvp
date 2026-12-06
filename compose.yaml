@@ -35,8 +35,14 @@ services:
     command: ["python", "ui/worker.py"]
     env_file:
       - .env
+    environment:
+      DECLARUS_TNVED_INDEX_PATH: /opt/declarus-rag/e5_index.npz
+      DECLARUS_TNVED_MODEL_DIR: /opt/declarus-e5
+      OMP_NUM_THREADS: "4"
     volumes:
       - ./ui/output:/app/ui/output
+      - "${DECLARUS_TNVED_RAG_DIR:-./research/hypothesis_2_check}:/opt/declarus-rag:ro"
+      - "${DECLARUS_TNVED_MODEL_DIR:-${HOME}/Library/Caches/Declarus/multilingual-e5-base/d128750597153bb5987e10b1c3493a34e5a4502a}:/opt/declarus-e5:ro"
     restart: unless-stopped
     healthcheck:
       disable: true
